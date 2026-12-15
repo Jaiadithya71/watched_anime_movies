@@ -7,10 +7,10 @@ MyAnimeList export (watched_anime_list.xml) containing **392** entries.
 | Status | Count |
 | --- | ---: |
 | Completed | 224 |
-| Watching | 15 |
+| Watching | 16 |
 | On-Hold | 17 |
 | Dropped | 28 |
-| Plan to Watch | 108 |
+| Plan to Watch | 107 |
 
 ## Completed (224)
 
@@ -241,7 +241,7 @@ MyAnimeList export (watched_anime_list.xml) containing **392** entries.
 | 223 | [Yamada-kun and the Seven Witches](https://myanimelist.net/anime/28677) | 28677 |
 | 224 | [Zom 100: Bucket List of the Dead](https://myanimelist.net/anime/54112) | 54112 |
 
-## Watching (15)
+## Watching (16)
 
 | # | Title | MAL ID |
 | ---: | --- | --- |
@@ -254,12 +254,13 @@ MyAnimeList export (watched_anime_list.xml) containing **392** entries.
 | 7 | [I'm Getting Married to a Girl I Hate in My Class](https://myanimelist.net/anime/59135) | 59135 |
 | 8 | [I'm Living with an Otaku NEET Kunoichi!?](https://myanimelist.net/anime/58082) | 58082 |
 | 9 | [KonoSuba: God's Blessing on This Wonderful World! 3](https://myanimelist.net/anime/49458) | 49458 |
-| 10 | [New Saga](https://myanimelist.net/anime/53397) | 53397 |
-| 11 | [The Faraway Paladin](https://myanimelist.net/anime/48761) | 48761 |
-| 12 | [The Heroic Legend of Arslan](https://myanimelist.net/anime/28249) | 28249 |
-| 13 | [The Junji Ito Collection](https://myanimelist.net/anime/36124) | 36124 |
-| 14 | [The Wrong Way to Use Healing Magic](https://myanimelist.net/anime/49613) | 49613 |
-| 15 | [Unnamed Memory](https://myanimelist.net/anime/53835) | 53835 |
+| 10 | [My Hero Academia 2](https://myanimelist.net/anime/33486) | 33486 |
+| 11 | [New Saga](https://myanimelist.net/anime/53397) | 53397 |
+| 12 | [The Faraway Paladin](https://myanimelist.net/anime/48761) | 48761 |
+| 13 | [The Heroic Legend of Arslan](https://myanimelist.net/anime/28249) | 28249 |
+| 14 | [The Junji Ito Collection](https://myanimelist.net/anime/36124) | 36124 |
+| 15 | [The Wrong Way to Use Healing Magic](https://myanimelist.net/anime/49613) | 49613 |
+| 16 | [Unnamed Memory](https://myanimelist.net/anime/53835) | 53835 |
 
 ## On-Hold (17)
 
@@ -316,7 +317,7 @@ MyAnimeList export (watched_anime_list.xml) containing **392** entries.
 | 27 | [Very Private Lesson](https://myanimelist.net/anime/1271) | 1271 |
 | 28 | [Yamada's First Time: B Gata H Kei](https://myanimelist.net/anime/7817) | 7817 |
 
-## Plan to Watch (108)
+## Plan to Watch (107)
 
 | # | Title | MAL ID |
 | ---: | --- | --- |
@@ -382,49 +383,48 @@ MyAnimeList export (watched_anime_list.xml) containing **392** entries.
 | 60 | [Miru: Paths to My Future](https://myanimelist.net/anime/55727) | 55727 |
 | 61 | [Mono: Weekend Animation](https://myanimelist.net/anime/58492) | 58492 |
 | 62 | [My Dress-Up Darling Season 2](https://myanimelist.net/anime/53065) | 53065 |
-| 63 | [My Hero Academia 2](https://myanimelist.net/anime/33486) | 33486 |
-| 64 | [My Wife Has No Emotion](https://myanimelist.net/anime/58272) | 58272 |
-| 65 | [Mysterious Play](https://myanimelist.net/anime/123) | 123 |
-| 66 | [Ninja Nonsense](https://myanimelist.net/anime/229) | 229 |
-| 67 | [Now and Then, Here and There](https://myanimelist.net/anime/160) | 160 |
-| 68 | [Once Upon a Witch's Death](https://myanimelist.net/anime/59169) | 59169 |
-| 69 | [Our Last Crusade or the Rise of a New World Season 2](https://myanimelist.net/anime/49981) | 49981 |
-| 70 | [Rascal Does Not Dream of a Sister Venturing Out](https://myanimelist.net/anime/53129) | 53129 |
-| 71 | [Rascal Does Not Dream of Santa Claus](https://myanimelist.net/anime/57433) | 57433 |
-| 72 | [Remake our Life!](https://myanimelist.net/anime/40904) | 40904 |
-| 73 | [Rent-a-Girlfriend Season 4](https://myanimelist.net/anime/59277) | 59277 |
-| 74 | [Seven Mortal Sins](https://myanimelist.net/anime/33834) | 33834 |
-| 75 | [Shuffle!](https://myanimelist.net/anime/79) | 79 |
-| 76 | [Sonny Boy & Dewdrop Girl](https://myanimelist.net/anime/20673) | 20673 |
-| 77 | [Spy Classroom](https://myanimelist.net/anime/51252) | 51252 |
-| 78 | [Stand My Heroes: Piece of Truth](https://myanimelist.net/anime/38331) | 38331 |
-| 79 | [Strike the Blood](https://myanimelist.net/anime/18277) | 18277 |
-| 80 | [Strike the Blood III](https://myanimelist.net/anime/37449) | 37449 |
-| 81 | [Sugar Apple Fairy Tale](https://myanimelist.net/anime/49980) | 49980 |
-| 82 | [Sugar Apple Fairy Tale, Part 2](https://myanimelist.net/anime/54842) | 54842 |
-| 83 | [TenPuru: No One Can Live on Loneliness](https://myanimelist.net/anime/54275) | 54275 |
-| 84 | [That Time I Got Reincarnated as a Slime Season 2: Digression - Hinata Sakaguchi](https://myanimelist.net/anime/45753) | 45753 |
-| 85 | [The Catcher in the Ballpark!](https://myanimelist.net/anime/60293) | 60293 |
-| 86 | [The Country of Rare Treasure](https://myanimelist.net/anime/42178) | 42178 |
-| 87 | [The Daily Life of the Immortal King](https://myanimelist.net/anime/41094) | 41094 |
-| 88 | [The Duke of Death and His Maid](https://myanimelist.net/anime/47257) | 47257 |
-| 89 | [The Gorilla God's Go-To Girl](https://myanimelist.net/anime/59935) | 59935 |
-| 90 | [The Marginal Service](https://myanimelist.net/anime/53587) | 53587 |
-| 91 | [The Misfit of Demon King Academy II Part 2](https://myanimelist.net/anime/48418) | 48418 |
-| 92 | [The Perfect Insider](https://myanimelist.net/anime/28621) | 28621 |
-| 93 | [The Qwaser of Stigmata](https://myanimelist.net/anime/6500) | 6500 |
-| 94 | [The Rising of the Shield Hero Season 4](https://myanimelist.net/anime/57907) | 57907 |
-| 95 | [The Summer Hikaru Died](https://myanimelist.net/anime/58913) | 58913 |
-| 96 | [The Twelve Kingdoms](https://myanimelist.net/anime/153) | 153 |
-| 97 | [The Vexations of a Shut-In Vampire Princess](https://myanimelist.net/anime/54103) | 54103 |
-| 98 | [The Water Magician](https://myanimelist.net/anime/60732) | 60732 |
-| 99 | [The World God Only Knows](https://myanimelist.net/anime/8525) | 8525 |
-| 100 | [There's No Freaking Way I'll be Your Lover! Unless...](https://myanimelist.net/anime/60326) | 60326 |
-| 101 | [Trinity Seven](https://myanimelist.net/anime/25157) | 25157 |
-| 102 | [Uglymug, Epicfighter](https://myanimelist.net/anime/60316) | 60316 |
-| 103 | [Umineko: When They Cry](https://myanimelist.net/anime/4896) | 4896 |
-| 104 | [Warlords of Sigrdrifa](https://myanimelist.net/anime/41372) | 41372 |
-| 105 | [We Never Learn: BOKUBEN](https://myanimelist.net/anime/38186) | 38186 |
-| 106 | [We Were There](https://myanimelist.net/anime/1222) | 1222 |
-| 107 | [You and Me.](https://myanimelist.net/anime/10460) | 10460 |
-| 108 | [Yusibu: I couldnt become a hero, so I reluctantly decided to get a job.](https://myanimelist.net/anime/18677) | 18677 |
+| 63 | [My Wife Has No Emotion](https://myanimelist.net/anime/58272) | 58272 |
+| 64 | [Mysterious Play](https://myanimelist.net/anime/123) | 123 |
+| 65 | [Ninja Nonsense](https://myanimelist.net/anime/229) | 229 |
+| 66 | [Now and Then, Here and There](https://myanimelist.net/anime/160) | 160 |
+| 67 | [Once Upon a Witch's Death](https://myanimelist.net/anime/59169) | 59169 |
+| 68 | [Our Last Crusade or the Rise of a New World Season 2](https://myanimelist.net/anime/49981) | 49981 |
+| 69 | [Rascal Does Not Dream of a Sister Venturing Out](https://myanimelist.net/anime/53129) | 53129 |
+| 70 | [Rascal Does Not Dream of Santa Claus](https://myanimelist.net/anime/57433) | 57433 |
+| 71 | [Remake our Life!](https://myanimelist.net/anime/40904) | 40904 |
+| 72 | [Rent-a-Girlfriend Season 4](https://myanimelist.net/anime/59277) | 59277 |
+| 73 | [Seven Mortal Sins](https://myanimelist.net/anime/33834) | 33834 |
+| 74 | [Shuffle!](https://myanimelist.net/anime/79) | 79 |
+| 75 | [Sonny Boy & Dewdrop Girl](https://myanimelist.net/anime/20673) | 20673 |
+| 76 | [Spy Classroom](https://myanimelist.net/anime/51252) | 51252 |
+| 77 | [Stand My Heroes: Piece of Truth](https://myanimelist.net/anime/38331) | 38331 |
+| 78 | [Strike the Blood](https://myanimelist.net/anime/18277) | 18277 |
+| 79 | [Strike the Blood III](https://myanimelist.net/anime/37449) | 37449 |
+| 80 | [Sugar Apple Fairy Tale](https://myanimelist.net/anime/49980) | 49980 |
+| 81 | [Sugar Apple Fairy Tale, Part 2](https://myanimelist.net/anime/54842) | 54842 |
+| 82 | [TenPuru: No One Can Live on Loneliness](https://myanimelist.net/anime/54275) | 54275 |
+| 83 | [That Time I Got Reincarnated as a Slime Season 2: Digression - Hinata Sakaguchi](https://myanimelist.net/anime/45753) | 45753 |
+| 84 | [The Catcher in the Ballpark!](https://myanimelist.net/anime/60293) | 60293 |
+| 85 | [The Country of Rare Treasure](https://myanimelist.net/anime/42178) | 42178 |
+| 86 | [The Daily Life of the Immortal King](https://myanimelist.net/anime/41094) | 41094 |
+| 87 | [The Duke of Death and His Maid](https://myanimelist.net/anime/47257) | 47257 |
+| 88 | [The Gorilla God's Go-To Girl](https://myanimelist.net/anime/59935) | 59935 |
+| 89 | [The Marginal Service](https://myanimelist.net/anime/53587) | 53587 |
+| 90 | [The Misfit of Demon King Academy II Part 2](https://myanimelist.net/anime/48418) | 48418 |
+| 91 | [The Perfect Insider](https://myanimelist.net/anime/28621) | 28621 |
+| 92 | [The Qwaser of Stigmata](https://myanimelist.net/anime/6500) | 6500 |
+| 93 | [The Rising of the Shield Hero Season 4](https://myanimelist.net/anime/57907) | 57907 |
+| 94 | [The Summer Hikaru Died](https://myanimelist.net/anime/58913) | 58913 |
+| 95 | [The Twelve Kingdoms](https://myanimelist.net/anime/153) | 153 |
+| 96 | [The Vexations of a Shut-In Vampire Princess](https://myanimelist.net/anime/54103) | 54103 |
+| 97 | [The Water Magician](https://myanimelist.net/anime/60732) | 60732 |
+| 98 | [The World God Only Knows](https://myanimelist.net/anime/8525) | 8525 |
+| 99 | [There's No Freaking Way I'll be Your Lover! Unless...](https://myanimelist.net/anime/60326) | 60326 |
+| 100 | [Trinity Seven](https://myanimelist.net/anime/25157) | 25157 |
+| 101 | [Uglymug, Epicfighter](https://myanimelist.net/anime/60316) | 60316 |
+| 102 | [Umineko: When They Cry](https://myanimelist.net/anime/4896) | 4896 |
+| 103 | [Warlords of Sigrdrifa](https://myanimelist.net/anime/41372) | 41372 |
+| 104 | [We Never Learn: BOKUBEN](https://myanimelist.net/anime/38186) | 38186 |
+| 105 | [We Were There](https://myanimelist.net/anime/1222) | 1222 |
+| 106 | [You and Me.](https://myanimelist.net/anime/10460) | 10460 |
+| 107 | [Yusibu: I couldnt become a hero, so I reluctantly decided to get a job.](https://myanimelist.net/anime/18677) | 18677 |
