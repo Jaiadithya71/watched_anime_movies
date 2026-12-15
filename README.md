@@ -1,13 +1,13 @@
 # Watched Anime List
 
-MyAnimeList export (watched_anime_list.xml) containing **391** entries.
+MyAnimeList export (watched_anime_list.xml) containing **392** entries.
 
 ## Summary
 
 | Status | Count |
 | --- | ---: |
 | Completed | 224 |
-| Watching | 14 |
+| Watching | 15 |
 | On-Hold | 17 |
 | Dropped | 28 |
 | Plan to Watch | 108 |
@@ -241,7 +241,7 @@ MyAnimeList export (watched_anime_list.xml) containing **391** entries.
 | 223 | [Yamada-kun and the Seven Witches](https://myanimelist.net/anime/28677) | 28677 |
 | 224 | [Zom 100: Bucket List of the Dead](https://myanimelist.net/anime/54112) | 54112 |
 
-## Watching (14)
+## Watching (15)
 
 | # | Title | MAL ID |
 | ---: | --- | --- |
@@ -249,16 +249,17 @@ MyAnimeList export (watched_anime_list.xml) containing **391** entries.
 | 2 | [Ascendance of a Bookworm Season 2](https://myanimelist.net/anime/40815) | 40815 |
 | 3 | [Chivalry of a Failed Knight](https://myanimelist.net/anime/30296) | 30296 |
 | 4 | [Dan Da Dan](https://myanimelist.net/anime/57334) | 57334 |
-| 5 | [I Can't Understand What My Husband Is Saying](https://myanimelist.net/anime/26349) | 26349 |
-| 6 | [I'm Getting Married to a Girl I Hate in My Class](https://myanimelist.net/anime/59135) | 59135 |
-| 7 | [I'm Living with an Otaku NEET Kunoichi!?](https://myanimelist.net/anime/58082) | 58082 |
-| 8 | [KonoSuba: God's Blessing on This Wonderful World! 3](https://myanimelist.net/anime/49458) | 49458 |
-| 9 | [New Saga](https://myanimelist.net/anime/53397) | 53397 |
-| 10 | [The Faraway Paladin](https://myanimelist.net/anime/48761) | 48761 |
-| 11 | [The Heroic Legend of Arslan](https://myanimelist.net/anime/28249) | 28249 |
-| 12 | [The Junji Ito Collection](https://myanimelist.net/anime/36124) | 36124 |
-| 13 | [The Wrong Way to Use Healing Magic](https://myanimelist.net/anime/49613) | 49613 |
-| 14 | [Unnamed Memory](https://myanimelist.net/anime/53835) | 53835 |
+| 5 | [From the New World](https://myanimelist.net/anime/13125) | 13125 |
+| 6 | [I Can't Understand What My Husband Is Saying](https://myanimelist.net/anime/26349) | 26349 |
+| 7 | [I'm Getting Married to a Girl I Hate in My Class](https://myanimelist.net/anime/59135) | 59135 |
+| 8 | [I'm Living with an Otaku NEET Kunoichi!?](https://myanimelist.net/anime/58082) | 58082 |
+| 9 | [KonoSuba: God's Blessing on This Wonderful World! 3](https://myanimelist.net/anime/49458) | 49458 |
+| 10 | [New Saga](https://myanimelist.net/anime/53397) | 53397 |
+| 11 | [The Faraway Paladin](https://myanimelist.net/anime/48761) | 48761 |
+| 12 | [The Heroic Legend of Arslan](https://myanimelist.net/anime/28249) | 28249 |
+| 13 | [The Junji Ito Collection](https://myanimelist.net/anime/36124) | 36124 |
+| 14 | [The Wrong Way to Use Healing Magic](https://myanimelist.net/anime/49613) | 49613 |
+| 15 | [Unnamed Memory](https://myanimelist.net/anime/53835) | 53835 |
 
 ## On-Hold (17)
 

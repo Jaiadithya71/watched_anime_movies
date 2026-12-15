@@ -2349,4 +2349,10 @@
     <my_status>Completed</my_status>
     <update_on_import>1</update_on_import>
   </anime>
+  <anime>
+    <series_animedb_id>13125</series_animedb_id>
+    <series_title>From the New World</series_title>
+    <my_status>Watching</my_status>
+    <update_on_import>1</update_on_import>
+  </anime>
 </myanimelist>
