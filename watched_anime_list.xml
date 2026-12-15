@@ -192,7 +192,7 @@
   <anime>
     <series_animedb_id>59205</series_animedb_id>
     <series_title>Clevatess</series_title>
-    <my_status>Plan to Watch</my_status>
+    <my_status>Completed</my_status>
     <update_on_import>1</update_on_import>
   </anime>
   <anime>
@@ -1470,7 +1470,7 @@
   <anime>
     <series_animedb_id>57334</series_animedb_id>
     <series_title>Dan Da Dan</series_title>
-    <my_status>Watching</my_status>
+    <my_status>Completed</my_status>
     <update_on_import>1</update_on_import>
   </anime>
   <anime>
@@ -2214,7 +2214,7 @@
   <anime>
     <series_animedb_id>49458</series_animedb_id>
     <series_title>KonoSuba: God's Blessing on This Wonderful World! 3</series_title>
-    <my_status>Watching</my_status>
+    <my_status>Completed</my_status>
     <update_on_import>1</update_on_import>
   </anime>
   <anime>
@@ -2461,6 +2461,18 @@
     <series_animedb_id>61200</series_animedb_id>
     <series_title>Record of Ragnarok III</series_title>
     <my_status>Plan to Watch</my_status>
+    <update_on_import>1</update_on_import>
+  </anime>
+  <anime>
+    <series_animedb_id>30831</series_animedb_id>
+    <series_title>KonoSuba: God's Blessing on This Wonderful World!</series_title>
+    <my_status>Completed</my_status>
+    <update_on_import>1</update_on_import>
+  </anime>
+  <anime>
+    <series_animedb_id>34626</series_animedb_id>
+    <series_title>KonoSuba: God's Blessing on This Wonderful World! 2</series_title>
+    <my_status>Completed</my_status>
     <update_on_import>1</update_on_import>
   </anime>
 </myanimelist>
