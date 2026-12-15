@@ -103,7 +103,7 @@ MyAnimeList export (watched_anime_list.xml) containing **413** entries.
 | 85 | [Kiss Him, Not Me!](https://myanimelist.net/anime/32899) | 32899 |
 | 86 | [Kokkoku](https://myanimelist.net/anime/36548) | 36548 |
 | 87 | [KonoSuba: God's Blessing on This Wonderful World!](https://myanimelist.net/anime/30831) | 30831 |
-| 88 | [KonoSuba: God's Blessing on This Wonderful World! 2](https://myanimelist.net/anime/34626) | 34626 |
+| 88 | [KonoSuba: God's Blessing on This Wonderful World! 2](https://myanimelist.net/anime/32937) | 32937 |
 | 89 | [KonoSuba: God's Blessing on This Wonderful World! 3](https://myanimelist.net/anime/49458) | 49458 |
 | 90 | [Last Exile](https://myanimelist.net/anime/97) | 97 |
 | 91 | [Made in Abyss Movie 1: Journey's Dawn](https://myanimelist.net/anime/37514) | 37514 |
