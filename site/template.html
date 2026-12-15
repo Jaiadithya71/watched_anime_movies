@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#201f31">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>My Anime</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#201f31; --bg2:#1a1929; --panel:#2a2942; --panel2:#323150; --line:#3b3a5c;
+  --txt:#f6f5fb; --muted:#a6a3c2; --pink:#ff5f9e; --pink-soft:#ffa8cf;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-size:14px;line-height:1.45;-webkit-font-smoothing:antialiased;padding-bottom:34px}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block}
+header.top{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:10px;padding:10px 14px 8px;
+  background:rgba(26,25,41,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.05)}
+.brand{font-weight:700;font-size:19px;letter-spacing:-.2px;display:flex;align-items:baseline;gap:1px}
+.brand .dot{color:var(--pink);margin:0 1px}
+.brand .pk{color:var(--pink)}
+.spacer{flex:1}
+.iconbtn{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--panel);
+  border:1px solid var(--line);color:var(--txt)}
+.iconbtn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.searchwrap{padding:10px 14px 2px;display:none}
+.searchwrap.open{display:block}
+.searchfield{display:flex;align-items:center;gap:8px;background:#fff;border-radius:12px;padding:0 12px;
+  box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.searchfield svg{width:17px;height:17px;stroke:#7a7890;fill:none;stroke-width:2.2;stroke-linecap:round;flex:none}
+.searchfield input{flex:1;border:0;outline:0;background:transparent;color:#1d1c2b;font-family:inherit;
+  font-size:15px;padding:11px 0;min-width:0}
+.searchfield input::placeholder{color:#8b899e}
+nav.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:12px 14px 4px;-webkit-overflow-scrolling:touch}
+nav.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:500;color:var(--muted);
+  background:var(--panel);border:1px solid var(--line);white-space:nowrap;transition:.15s}
+.tab .n{opacity:.6;font-size:12px;margin-left:4px}
+.tab[aria-selected="true"]{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:600}
+.tab[aria-selected="true"] .n{opacity:.85}
+</style>
+<style>
+.hero{position:relative;margin:12px 14px 4px;border-radius:18px;overflow:hidden;min-height:196px;
+  display:flex;align-items:flex-end;background:linear-gradient(135deg,#2a2942,#3a2b45);
+  box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.hero .bgimg{position:absolute;inset:0;background-size:cover;background-position:center 22%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(32,31,49,.1) 0%,rgba(32,31,49,.6) 42%,rgba(32,31,49,.97) 100%)}
+.hero .inner{position:relative;padding:16px;width:100%}
+.eyebrow{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-soft);font-weight:600;margin-bottom:6px}
+.hero h1{margin:0 0 8px;font-size:21px;line-height:1.22;font-weight:600;letter-spacing:-.3px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip{font-size:11px;font-weight:500;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.12);
+  color:#fff;border:1px solid rgba(255,255,255,.12)}
+.chip.pink{background:rgba(255,95,158,.2);border-color:rgba(255,95,158,.45);color:var(--pink-soft)}
+.sechead{display:flex;align-items:baseline;gap:8px;padding:16px 14px 10px}
+.sechead h2{margin:0;font-size:16px;font-weight:600;letter-spacing:-.2px}
+.sechead .count{font-size:12px;color:var(--muted)}
+.sechead .line{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 14px}
+@media(min-width:520px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:760px){.grid{grid-template-columns:repeat(5,1fr);gap:14px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(6,1fr)}}
+@media(min-width:760px){.hero{min-height:250px}.hero h1{font-size:26px}}
+.card{position:relative;min-width:0;cursor:pointer}
+.poster{position:relative;aspect-ratio:2/3;border-radius:12px;overflow:hidden;
+  background:linear-gradient(160deg,#3a3958,#26253c);box-shadow:0 6px 16px rgba(0,0,0,.3);transition:transform .16s}
+.card:active .poster{transform:scale(.97)}
+.poster img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1}
+.poster .fb{position:absolute;inset:0;z-index:0;display:grid;place-items:center;font-size:24px;font-weight:600;color:rgba(255,255,255,.75)}
+.badge{position:absolute;top:6px;left:6px;z-index:2;font-size:9.5px;font-weight:600;letter-spacing:.04em;padding:3px 6px;
+  border-radius:6px;background:rgba(20,19,32,.82);color:#fff}
+.badge.pink{background:rgba(255,95,158,.92)}
+.tickbtn{position:absolute;right:6px;bottom:6px;z-index:2;width:30px;height:30px;border-radius:50%;
+  background:rgba(20,19,32,.72);border:1.5px solid rgba(255,255,255,.55);display:grid;place-items:center;color:#fff}
+.tickbtn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.tickbtn[aria-pressed="true"]{background:var(--pink);border-color:var(--pink)}
+.tickbtn[aria-pressed="true"] svg{opacity:1}
+.card h3{margin:7px 1px 1px;font-size:11.5px;font-weight:500;line-height:1.32;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:30px}
+.card .meta{font-size:10.5px;color:var(--muted);margin:0 1px}
+.morewrap{padding:18px 14px 6px;display:flex;justify-content:center}
+.morebtn{padding:11px 22px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:13px;font-weight:500}
+footer{padding:24px 16px 8px;color:var(--muted);font-size:11.5px;text-align:center;line-height:1.6}
+.empty{padding:44px 14px;text-align:center;color:var(--muted);font-size:13px}
+</style>
+<style>
+.sheet{position:fixed;inset:0;z-index:60;display:none;align-items:flex-end;background:rgba(10,9,18,.62);backdrop-filter:blur(3px)}
+.sheet[data-open="1"]{display:flex}
+.sheet-in{width:100%;max-height:88vh;overflow:auto;background:var(--bg2);border-radius:20px 20px 0 0;
+  padding:8px 16px 22px;border-top:1px solid var(--line);animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(18px);opacity:.6}to{transform:none;opacity:1}}
+.grab{width:38px;height:4px;border-radius:99px;background:var(--line);margin:4px auto 12px}
+.sheet h3{margin:0 0 4px;font-size:17px;font-weight:600}
+.sheet .hint{color:var(--muted);font-size:12.5px;margin:6px 0}
+.btnrow{display:flex;gap:10px;margin-top:10px}
+.btn{flex:1;padding:12px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);
+  font-size:13.5px;font-weight:500;text-align:center}
+.btn.primary{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:600}
+.btn.ghost{background:transparent}
+textarea{width:100%;min-height:66px;margin-top:10px;border-radius:12px;background:var(--panel);border:1px solid var(--line);
+  color:var(--txt);padding:10px;font-family:ui-monospace,monospace;font-size:12px;resize:vertical}
+.detail-top{display:flex;gap:14px}
+.detail-top .dp{width:94px;flex:none;aspect-ratio:2/3;border-radius:12px;overflow:hidden;background:var(--panel)}
+.detail-top .dp img{width:100%;height:100%;object-fit:cover}
+.detail-top .dt{min-width:0;padding-top:2px}
+.detail-top h3{margin:0 0 6px;font-size:17px;line-height:1.25}
+.detail-syn{margin:14px 0 0;font-size:13px;color:#cfcce0;line-height:1.6}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">My <span class="pk">Anime</span></div>
+  <div class="spacer"></div>
+  <button class="iconbtn" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+  <button class="iconbtn" id="menuBtn" aria-label="Your progress"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+</header>
+<div class="searchwrap" id="searchWrap">
+  <div class="searchfield">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+    <input id="q" type="search" placeholder="Search your list" autocomplete="off" autocapitalize="none" enterkeyhint="search">
+  </div>
+</div>
+<nav class="tabs" id="tabs"></nav>
+<section class="hero" id="hero"></section>
+<div class="sechead"><h2 id="secTitle">Plan to Watch</h2><span class="count" id="secCount"></span><span class="line"></span></div>
+<main class="grid" id="grid"></main>
+<div class="morewrap" id="moreWrap" hidden><button class="morebtn" id="moreBtn">Show more</button></div>
+<footer><div id="footStats"></div><div id="syncState"></div><div id="repoState"></div></footer>
+<div class="sheet" id="detailSheet"><div class="sheet-in">
+  <div class="grab"></div>
+  <div class="detail-top"><div class="dp" id="dPoster"></div><div class="dt"><h3 id="dTitle"></h3><div class="chips" id="dChips"></div></div></div>
+  <p class="detail-syn" id="dSyn"></p>
+  <div class="btnrow" id="dActions"></div>
+  <div class="btnrow"><button class="btn ghost" id="dClose">Close</button></div>
+</div></div>
+<div class="sheet" id="menuSheet"><div class="sheet-in">
+  <div class="grab"></div>
+  <h3>Your progress</h3>
+  <p class="hint" id="menuStats"></p><p class="hint" id="menuSync"></p><p class="hint" id="menuRepo"></p>
+  <div class="btnrow"><button class="btn" id="linkBtn">Copy my sync link</button></div>
+  <div class="btnrow"><button class="btn primary" id="exportBtn">Download backup</button><button class="btn" id="copyBtn">Copy backup</button></div>
+  <div class="btnrow"><button class="btn" id="importBtn">Restore from backup</button><button class="btn" id="resetBtn">Reset ticks</button></div>
+  <textarea id="importArea" placeholder="Paste a backup here, then tap Restore from backup again."></textarea>
+  <input type="file" id="fileInput" accept="application/json,.json" hidden>
+  <p class="hint">Ticks are saved on the server under your sync link, so they follow you to another device. Keep that link: opening the plain address on a browser whose data was cleared starts an empty profile. The backup is a second copy.</p>
+  <div class="btnrow"><button class="btn" id="closeMenu">Close</button></div>
+</div></div>
+<script>
+const DATA = __DATA__;
+const LIST = DATA.list, CONT = DATA.cont, COUNTS = DATA.counts;
+const KEY='sequelFeed.ticks.v1', FKEY='sequelFeed.filter.v1', PKEY='sequelFeed.pid.v1';
+const ID_RE=/^[a-z0-9]{16,40}$/;
+let ticks={}; try{ticks=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){ticks={};}
+let view=localStorage.getItem(FKEY)||'plan';
+if(!['plan','watching','onhold','dropped','completed','new'].includes(view)) view='plan';
+let q='', shown=0; const PAGE=48;
+function makeId(){const a=new Uint8Array(12);crypto.getRandomValues(a);let s='';for(const b of a)s+=b.toString(36).padStart(2,'0');return s.slice(0,20);}
+function profileId(){
+  let id=new URL(location.href).searchParams.get('p')||'';
+  if(!ID_RE.test(id)){try{id=localStorage.getItem(PKEY)||'';}catch(e){id='';}}
+  if(!ID_RE.test(id))id=makeId();
+  try{localStorage.setItem(PKEY,id);}catch(e){}
+  const u=new URL(location.href);
+  if(u.searchParams.get('p')!==id){u.searchParams.set('p',id);history.replaceState(null,'',u.toString());}
+  return id;
+}
+const PID=profileId(); let pushTimer=null;
+const TABS=[{k:'plan',l:'Plan to Watch',n:()=>countBy('Plan to Watch')},{k:'watching',l:'Watching',n:()=>countBy('Watching')},
+  {k:'onhold',l:'On-Hold',n:()=>countBy('On-Hold')},{k:'dropped',l:'Dropped',n:()=>countBy('Dropped')},
+  {k:'completed',l:'Completed',n:()=>countBy('Completed')},{k:'new',l:'New Seasons',n:()=>CONT.length}];
+const STATUS={plan:'Plan to Watch',watching:'Watching',onhold:'On-Hold',dropped:'Dropped',completed:'Completed'};
+function setRepo(s){
+  const t=s==='off'?'Repo sync is off. No GitHub token is set on the server, so ticks stay on the server only and watched_anime_movies is not updated.'
+   :s==='ready'?'Repo sync is on: a tick also adds the title to watched_anime_movies on GitHub.'
+   :s==='owner_only'?'This profile saves to the server only. GitHub sync runs for the main profile, so nothing here is written to watched_anime_movies.'
+   :s==='pushed'?'watched_anime_movies was updated on GitHub just now.'
+   :s==='failed'?'Saved on the server, but the GitHub update failed. It retries on your next tick.':'Checking repo sync…';
+  document.getElementById('repoState').textContent=t; const m=document.getElementById('menuRepo'); if(m)m.textContent=t;
+}
+function setSync(s){
+  const t=s==='synced'?'Saved on the server. It follows you to another device with your sync link.'
+   :s==='pending'?'Saving to the server…'
+   :s==='offline'?'Server unreachable, so this tick is saved on this phone only. It will retry next time you open the page.':'Checking the server…';
+  document.getElementById('syncState').textContent=t; const m=document.getElementById('menuSync'); if(m)m.textContent=t;
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(ticks));}catch(e){}}
+function pushSoon(){clearTimeout(pushTimer);pushTimer=setTimeout(pushTicks,350);}
+async function pushTicks(){
+  setSync('pending');
+  try{
+    const r=await fetch('/api/ticks',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({pid:PID,ticks})});
+    if(!r.ok)throw new Error('bad');
+    const j=await r.json().catch(()=>({}));
+    setSync('synced');
+    if(j&&j.repo)setRepo(j.repo==='off'?'off':j.repo==='skipped'?'owner_only':j.repo==='failed'?'failed':'pushed');
+    localStorage.setItem(KEY,JSON.stringify(ticks));
+  }catch(e){setSync('offline');}
+}
+async function pullTicks(){
+  try{
+    const r=await fetch('/api/ticks?pid='+encodeURIComponent(PID),{cache:'no-store'});
+    if(!r.ok)throw new Error('bad');
+    const j=await r.json(); const server=j&&j.ticks;
+    setRepo(j&&j.repo?'ready':(j&&j.repoMode==='owner_only'?'owner_only':'off'));
+    if(server&&typeof server==='object'&&Object.keys(server).length){ticks=server;save();render();setSync('synced');}
+    else if(Object.keys(ticks).length){await pushTicks();}
+    else setSync('synced');
+  }catch(e){setSync('offline');}
+}
+const $=id=>document.getElementById(id);
+function effStatus(r){return ticks['m'+r.i]?'Completed':r.s;}
+function countBy(st){let n=0;for(const r of LIST)if(effStatus(r)===st)n++;return n;}
+function items(){
+  let list;
+  if(view==='new') list=CONT.map(r=>({kind:'cont',id:r.i,title:r.t,series:r.ser,mal:r.mal,y:r.y,f:r.f,sec:r.sec,syn:r.syn,c:r.c,col:r.col}));
+  else list=LIST.filter(r=>effStatus(r)===STATUS[view]).map(r=>({kind:'list',id:'m'+r.i,title:r.t,mal:r.i,y:r.y,f:r.f,e:r.e,c:r.c,col:r.col,st:effStatus(r)}));
+  if(q){const s=q.toLowerCase();list=list.filter(r=>((r.title||'')+' '+(r.series||'')).toLowerCase().includes(s));}
+  return list;
+}
+function yearOf(r){return r.y?String(r.y):'TBA';}
+const FMTL={TV:'TV',TV_SHORT:'Short',MOVIE:'Movie',ONA:'ONA',OVA:'OVA',SPECIAL:'Special'};function metaOf(r){const bits=[yearOf(r)];if(r.e)bits.push(r.e+' ep');else if(r.f)bits.push(FMTL[r.f]||r.f);return bits.join(' · ');}
+function tickIcon(){return '<svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"></path></svg>';}
+function renderTabs(){
+  $('tabs').innerHTML=TABS.map(t=>'<button class="tab" data-k="'+t.k+'" aria-selected="'+(t.k===view)+'">'+t.l+'<span class="n">'+t.n()+'</span></button>').join('');
+  [...$('tabs').children].forEach(b=>b.onclick=()=>{view=b.dataset.k;localStorage.setItem(FKEY,view);shown=PAGE;render();window.scrollTo({top:0,behavior:'smooth'});});
+}
+function renderHero(){
+  const pool=LIST.filter(r=>effStatus(r)==='Plan to Watch');
+  if(!pool.length){$('hero').style.display='none';return;}
+  $('hero').style.display='';
+  const day=Math.floor(Date.now()/864e5);
+  const r=pool[day%pool.length];
+  $('hero').innerHTML='<div class="bgimg" style="background-image:url(\''+(r.c||'')+'\')"></div><div class="shade"></div>'+
+    '<div class="inner"><div class="eyebrow">From your Plan to Watch</div><h1>'+esc(r.t)+'</h1>'+
+    '<div class="chips"><span class="chip pink">Plan to Watch</span><span class="chip">'+metaOf({y:r.y,e:r.e,f:r.f,kind:'list'})+'</span></div></div>';
+  $('hero').onclick=()=>openDetail({kind:'list',id:'m'+r.i,title:r.t,mal:r.i,y:r.y,f:r.f,e:r.e,c:r.c,st:'Plan to Watch'});
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function card(r){
+  const on=!!ticks[r.id];
+  const badge=r.kind==='cont'?'<span class="badge pink">New</span>':(r.f?'<span class="badge">'+esc(FMTL[r.f]||r.f)+'</span>':'');
+  const tick='<button class="tickbtn" aria-pressed="'+on+'" data-tick="'+r.id+'" aria-label="Mark watched">'+tickIcon()+'</button>';
+  return '<div class="card" data-k="'+r.kind+'" data-id="'+esc(r.id)+'"><div class="poster">'+
+    (r.c?'<img loading="lazy" src="'+esc(r.c)+'" alt="" onerror="this.style.display=\'none\'">':'')+
+    '<div class="fb">'+esc((r.title||'?').slice(0,1))+'</div>'+badge+tick+'</div>'+
+    '<h3>'+esc(r.title)+'</h3><div class="meta">'+esc(metaOf(r))+'</div></div>';
+}
+function render(){
+  renderTabs(); renderHero();
+  const all=items();
+  $('secTitle').textContent=TABS.find(t=>t.k===view).l;
+  $('secCount').textContent=all.length+(all.length===1?' title':' titles');
+  if(!all.length){$('grid').innerHTML='<div class="empty" style="grid-column:1/-1">'+(q?'Nothing matches that search.':'Nothing in this list.')+'</div>';$('moreWrap').hidden=true;return;}
+  const slice=all.slice(0,shown);
+  $('grid').innerHTML=slice.map(card).join('');
+  $('moreWrap').hidden=all.length<=shown;
+  $('moreBtn').textContent='Show more ('+(all.length-shown)+')';
+  [...$('grid').querySelectorAll('.tickbtn')].forEach(b=>b.onclick=e=>{e.stopPropagation();toggle(b.dataset.tick);});
+  [...$('grid').querySelectorAll('.card')].forEach(c=>c.onclick=()=>{
+    const id=c.dataset.id; const r=all.find(x=>x.id===id&&x.kind===c.dataset.k); if(r)openDetail(r);});
+  updateStats();
+}
+function toggle(id){
+  const now=!ticks[id];
+  if(now)ticks[id]=true;else delete ticks[id];
+  save();
+  [...document.querySelectorAll('[data-tick="'+id+'"]')].forEach(b=>b.setAttribute('aria-pressed',String(now)));
+  const dt=document.querySelector('#dActions [data-tick="'+id+'"]'); if(dt){dt.textContent=now?'Watched ✓':'Mark watched';dt.className='btn '+(now?'primary':'primary');}
+  if(navigator.vibrate)navigator.vibrate(now?12:0);
+  updateStats(); pushSoon();
+  if(id.charAt(0)==='m'&&$('detailSheet').dataset.open!=='1')render();
+}
+function updateStats(){
+  const total=Object.keys(ticks).length;
+  $('menuStats').textContent='Ticked '+total+' of '+CONT.length+' new-season continuations. Your list has '+LIST.length+' titles.';
+  $('footStats').textContent=LIST.length+' titles · '+CONT.length+' new seasons · '+total+' ticked';
+}
+function openDetail(r){
+  const on=r.kind==='cont'&&!!ticks[r.id];
+  $('dPoster').innerHTML=r.c?'<img src="'+esc(r.c)+'" alt="">':'<div class="fb">'+esc((r.title||'?').slice(0,1))+'</div>';
+  $('dTitle').textContent=r.title;
+  const chips=[];
+  if(r.kind==='cont'){chips.push('<span class="chip pink">New season</span>');if(r.series)chips.push('<span class="chip">after '+esc(r.series)+'</span>');}
+  else chips.push('<span class="chip pink">'+esc(on?'Completed':(r.st||STATUS[view]||'On your list'))+'</span>');
+  chips.push('<span class="chip">'+esc(metaOf(r))+'</span>');
+  $('dChips').innerHTML=chips.join('');
+  $('dSyn').textContent=r.syn||'';
+  $('dSyn').style.display=r.syn?'':'none';
+  let acts='';
+  acts+='<button class="btn primary" data-tick="'+r.id+'" id="dTick">'+(on?'Watched ✓':'Mark watched')+'</button>';
+  if(r.mal)acts+='<a class="btn" href="https://myanimelist.net/anime/'+esc(r.mal)+'" target="_blank" rel="noopener">MAL ↗</a>';
+  $('dActions').innerHTML=acts;
+  const t=$('dTick'); if(t)t.onclick=()=>toggle(r.id);
+  $('detailSheet').dataset.open='1';
+}
+$('dClose').onclick=()=>{$('detailSheet').dataset.open='0';};
+$('detailSheet').onclick=e=>{if(e.target.id==='detailSheet')$('detailSheet').dataset.open='0';};
+$('moreBtn').onclick=()=>{shown+=PAGE;render();};
+$('searchBtn').onclick=()=>{const w=$('searchWrap');w.classList.toggle('open');if(w.classList.contains('open'))$('q').focus();};
+$('q').addEventListener('input',e=>{q=e.target.value.trim();shown=PAGE;render();});
+$('menuBtn').onclick=()=>{updateStats();$('menuSheet').dataset.open='1';};
+$('closeMenu').onclick=()=>{$('menuSheet').dataset.open='0';};
+$('menuSheet').onclick=e=>{if(e.target.id==='menuSheet')$('menuSheet').dataset.open='0';};
+function payload(){return JSON.stringify({version:1,exported:new Date().toISOString(),ticks:ticks},null,2);}
+$('exportBtn').onclick=()=>{
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([payload()],{type:'application/json'}));
+  a.download='sequel-progress-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+};
+$('copyBtn').onclick=async()=>{try{await navigator.clipboard.writeText(payload());$('menuStats').textContent='Backup copied to clipboard.';}
+  catch(e){$('importArea').value=payload();$('menuStats').textContent='Clipboard blocked, so the backup is in the box below.';}};
+$('importBtn').onclick=()=>{
+  const txt=$('importArea').value.trim();
+  if(txt){try{const o=JSON.parse(txt);const t=o.ticks||o;if(typeof t!=='object')throw 0;ticks=t;save();render();pushTicks();$('menuStats').textContent='Restored '+Object.keys(ticks).length+' ticks.';$('importArea').value='';}
+    catch(e){$('menuStats').textContent='That did not parse as a backup.';}}
+  else $('fileInput').click();
+};
+$('fileInput').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();
+  rd.onload=()=>{try{const o=JSON.parse(rd.result);ticks=o.ticks||o;save();render();pushTicks();$('menuStats').textContent='Restored '+Object.keys(ticks).length+' ticks.';}
+    catch(err){$('menuStats').textContent='That file did not parse as a backup.';}};rd.readAsText(f);});
+$('linkBtn').onclick=async()=>{const l=location.origin+location.pathname+'?p='+PID;
+  try{await navigator.clipboard.writeText(l);$('menuStats').textContent='Sync link copied. Open it on any device to get these ticks there.';}
+  catch(e){$('menuStats').textContent=l;}};
+$('resetBtn').onclick=()=>{if(!confirm('Clear every tick, here and on the server?'))return;ticks={};save();render();pushTicks();$('menuStats').textContent='All ticks cleared.';};
+shown=PAGE; render(); setSync('local'); setRepo('unknown'); pullTicks();
+</script>
+</body>
+</html>
