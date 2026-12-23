@@ -60,7 +60,7 @@
   <anime>
     <series_animedb_id>58913</series_animedb_id>
     <series_title>The Summer Hikaru Died</series_title>
-    <my_status>Plan to Watch</my_status>
+    <my_status>Completed</my_status>
     <update_on_import>1</update_on_import>
   </anime>
   <anime>
@@ -2478,6 +2478,24 @@
   <anime>
     <series_animedb_id>55454</series_animedb_id>
     <series_title>Record of Ragnarok II Part 2</series_title>
+    <my_status>Completed</my_status>
+    <update_on_import>1</update_on_import>
+  </anime>
+  <anime>
+    <series_animedb_id>9253</series_animedb_id>
+    <series_title>Steins;Gate</series_title>
+    <my_status>Completed</my_status>
+    <update_on_import>1</update_on_import>
+  </anime>
+  <anime>
+    <series_animedb_id>46102</series_animedb_id>
+    <series_title>Odd Taxi</series_title>
+    <my_status>Completed</my_status>
+    <update_on_import>1</update_on_import>
+  </anime>
+  <anime>
+    <series_animedb_id>53393</series_animedb_id>
+    <series_title>Heavenly Delusion</series_title>
     <my_status>Completed</my_status>
     <update_on_import>1</update_on_import>
   </anime>
