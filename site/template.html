@@ -223,7 +223,7 @@ function countBy(st){let n=0;for(const r of LIST)if(effStatus(r)===st)n++;return
 function items(){
   let list;
   if(view==='new') list=CONT.map(r=>({kind:'cont',id:r.i,title:r.t,series:r.ser,mal:r.mal,y:r.y,f:r.f,sec:r.sec,syn:r.syn,c:r.c,col:r.col}));
-  else list=LIST.filter(r=>effStatus(r)===STATUS[view]).map(r=>({kind:'list',id:'m'+r.i,title:r.t,mal:r.i,y:r.y,f:r.f,e:r.e,c:r.c,col:r.col,st:effStatus(r)}));
+  else list=LIST.filter(r=>effStatus(r)===STATUS[view]).map(r=>({kind:'list',id:'m'+r.i,title:r.t,mal:(r.mal===undefined?r.i:r.mal),y:r.y,f:r.f,e:r.e,c:r.c,col:r.col,st:effStatus(r)}));
   if(q){const s=q.toLowerCase();list=list.filter(r=>((r.title||'')+' '+(r.series||'')).toLowerCase().includes(s));}
   return list;
 }
@@ -336,3 +336,4 @@ shown=PAGE; render(); setSync('local'); setRepo('unknown'); pullTicks();
 </script>
 </body>
 </html>
+
