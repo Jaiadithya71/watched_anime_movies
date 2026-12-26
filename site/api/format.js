@@ -36,7 +36,7 @@ function parseOrders(md) {
     if (h) { cur = h[1]; orders[cur] = []; continue; }
     if (line.startsWith('## ')) { cur = null; continue; }
     if (cur) {
-      const r = /^\| \d+ \| \[.*?\]\(https:\/\/myanimelist\.net\/anime\/(\d+)\) \| \d+ \|$/.exec(line);
+      const r = /^\| \d+ \| \[.*?\]\(https:\/\/myanimelist\.net\/anime\/(\d+)(?:[\/?#][^)]*)?\) \| \d+ \|$/.exec(line);
       if (r) orders[cur].push(r[1]);
     }
   }
@@ -62,21 +62,53 @@ function orderedRows(rows, prev) {
   }
   return result;
 }
-function genReadme(entries, prevOrders) {
+// Titles in the README's Completed table that carry no MyAnimeList id (MAL does not list them).
+function parseExtras(md) {
+  const out = [];
+  let cur = null;
+  for (const line of md.split('\n')) {
+    const h = /^## (.+?)(?: \(\d+\))?$/.exec(line);
+    if (h) { cur = h[1].trim(); continue; }
+    if (line.startsWith('## ')) { cur = null; continue; }
+    if (cur !== 'Completed') continue;
+    const r = /^\| \d+ \| (.+?) \| (.+?) \|$/.exec(line);
+    if (!r) continue;
+    if (/^\d+$/.test(r[2])) continue;
+    if (r[1].startsWith('[')) continue;
+    const title = r[1].replace(/\s*\(no MAL(?: page)?\)\s*$/i, '').trim();
+    if (title) out.push(title);
+  }
+  return out;
+}
+function genReadme(entries, prevOrders, extras) {
+  const extraTitles = (extras || []).map(t => String(t).trim()).filter(t => t && !entries.some(e => e.title.trim().toLowerCase() === t.toLowerCase()));
   const counts = {};
   for (const s of ORDER) counts[s] = entries.filter(e => e.status === s).length;
+  counts.Completed += extraTitles.length;
   const total = ORDER.reduce((n, s) => n + counts[s], 0);
   const L = ['# Watched Anime List', '',
     'MyAnimeList export (watched_anime_list.xml) containing **' + total + '** entries.',
     '', '## Summary', '', '| Status | Count |', '| --- | ---: |'];
   for (const s of ORDER) if (counts[s]) L.push('| ' + s + ' | ' + counts[s] + ' |');
+  if (extraTitles.length) L.push('', 'Note: ' + extraTitles.join(', ') + ' ' + (extraTitles.length === 1 ? 'is' : 'are') + ' not listed on MyAnimeList, so ' + (extraTitles.length === 1 ? 'it has' : 'they have') + ' no MAL ID and ' + (extraTitles.length === 1 ? 'is' : 'are') + ' absent from the MAL XML export.');
   for (const s of ORDER) {
     const rows = entries.filter(e => e.status === s);
-    if (!rows.length) continue;
-    L.push('', '## ' + s + ' (' + rows.length + ')', '', '| # | Title | MAL ID |', '| ---: | --- | --- |');
-    const seq = orderedRows(rows, (prevOrders || {})[s]);
+    const tail = s === 'Completed' ? extraTitles : [];
+    if (!rows.length && !tail.length) continue;
+    L.push('', '## ' + s + ' (' + (rows.length + tail.length) + ')', '', '| # | Title | MAL ID |', '| ---: | --- | --- |');
+    const seq = orderedRows(rows, (prevOrders || {})[s]).map(e => ({
+      k: sortKey(e.title),
+      line: '[' + e.title + '](https://myanimelist.net/anime/' + e.id + ') | ' + e.id
+    }));
+    // Rows with no MAL id sit in the same alphabetical order as the rest of the table.
+    for (const t of tail) {
+      const k = sortKey(t);
+      let pos = seq.length;
+      for (let j = 0; j < seq.length; j++) if (seq[j].k > k) { pos = j; break; }
+      seq.splice(pos, 0, { k, line: t + ' (no MAL page) | Not on MAL' });
+    }
     seq.forEach((e, i) => {
-      L.push('| ' + (i + 1) + ' | [' + e.title + '](https://myanimelist.net/anime/' + e.id + ') | ' + e.id + ' |');
+      L.push('| ' + (i + 1) + ' | ' + e.line + ' |');
     });
   }
   return L.join('\n') + '\n';
@@ -88,4 +120,5 @@ function setStatus(xml, mal, status) {
   return xml.replace(re, (m, a, b, c) => a + status + c);
 }
 
-module.exports = { ORDER, parseXml, addEntry, removeEntry, setStatus, sortKey, parseOrders, orderedRows, genReadme };
+module.exports = { ORDER, parseXml, addEntry, removeEntry, setStatus, sortKey, parseOrders, parseExtras, orderedRows, genReadme };
+

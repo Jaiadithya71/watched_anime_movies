@@ -81,7 +81,7 @@ async function commitFiles(files, message) {
 }
 
 const FMT = require('./format.js');
-const { parseXml, addEntry, removeEntry, setStatus, parseOrders, genReadme } = FMT;
+const { parseXml, addEntry, removeEntry, setStatus, parseOrders, parseExtras, genReadme } = FMT;
 
 // ---------- repo sync ----------
 function malToTitle() {
@@ -131,7 +131,7 @@ async function syncRepo(pid, ticks) {
   for (const m of malBack) { xml = setStatus(xml, m, restatused[m]); delete restatused[m]; }
   for (const m of toRemove) xml = removeEntry(xml, m);
 
-  const readme = genReadme(parseXml(xml), parseOrders(md));
+  const readme = genReadme(parseXml(xml), parseOrders(md), parseExtras(md));
   const parts = [];
   if (toAdd.length) parts.push('add ' + toAdd.length);
   if (toStatus.length) parts.push('mark completed ' + toStatus.length);
@@ -192,3 +192,4 @@ module.exports = async (req, res) => {
     res.status(502).json({ error: 'store_unavailable' });
   }
 };
+
