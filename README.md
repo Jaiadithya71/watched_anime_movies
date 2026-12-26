@@ -1,18 +1,20 @@
 # Watched Anime List
 
-MyAnimeList export (watched_anime_list.xml) containing **416** entries.
+Watched list contains **418** titles: 416 in `watched_anime_list.xml` and 2 Completed titles without MAL entries.
 
 ## Summary
 
 | Status | Count |
 | --- | ---: |
-| Completed | 251 |
+| Completed | 253 |
 | Watching | 14 |
 | On-Hold | 17 |
 | Dropped | 28 |
 | Plan to Watch | 106 |
 
-## Completed (251)
+Note: Avatar Aang: The Last Airbender and Avatar: Seven Havens are not listed on MyAnimeList, so they have no MAL ID and are absent from the MAL XML export.
+
+## Completed (253)
 
 | # | Title | MAL ID |
 | ---: | --- | --- |
@@ -34,240 +36,241 @@ MyAnimeList export (watched_anime_list.xml) containing **416** entries.
 | 16 | [Attack on Titan: Final Season, Part 1](https://myanimelist.net/anime/40028) | 40028 |
 | 17 | [Attack on Titan: Final Season, Part 2](https://myanimelist.net/anime/48583) | 48583 |
 | 18 | [Attack on Titan: The Final Season Part 3](https://myanimelist.net/anime/51535) | 51535 |
-| 19 | [Black Clover](https://myanimelist.net/anime/34572) | 34572 |
-| 20 | [Black Summoner](https://myanimelist.net/anime/51064) | 51064 |
-| 21 | [Boarding School Juliet](https://myanimelist.net/anime/37475) | 37475 |
-| 22 | [BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense 2nd Season](https://myanimelist.net/anime/41514) | 41514 |
-| 23 | [Bokurano](https://myanimelist.net/anime/1690) | 1690 |
-| 24 | [Botan Kamiina Fully Blossoms When Drunk](https://myanimelist.net/anime/61186) | 61186 |
-| 25 | [Cautious Hero: The Hero Is Overpowered but Overly Cautious](https://myanimelist.net/anime/38659) | 38659 |
-| 26 | [Chain Chronicle: The Light of Haecceitas](https://myanimelist.net/anime/28833) | 28833 |
-| 27 | [Chillin' in Another World with Level 2 Super Cheat Powers](https://myanimelist.net/anime/56923) | 56923 |
-| 28 | [Citrus](https://myanimelist.net/anime/34382) | 34382 |
-| 29 | [Classroom of the Elite](https://myanimelist.net/anime/35507) | 35507 |
-| 30 | [Classroom of the Elite 2nd Season](https://myanimelist.net/anime/51096) | 51096 |
-| 31 | [Classroom of the Elite III](https://myanimelist.net/anime/51180) | 51180 |
-| 32 | [Clevatess](https://myanimelist.net/anime/59205) | 59205 |
-| 33 | [Clevatess Season 2](https://myanimelist.net/anime/62513) | 62513 |
-| 34 | [Code Geass: Lelouch of the Rebellion](https://myanimelist.net/anime/1575) | 1575 |
-| 35 | [Dan Da Dan](https://myanimelist.net/anime/57334) | 57334 |
-| 36 | [Dan Da Dan Season 2](https://myanimelist.net/anime/60543) | 60543 |
-| 37 | [Death Note](https://myanimelist.net/anime/1535) | 1535 |
-| 38 | [Demon Lord 2099](https://myanimelist.net/anime/54853) | 54853 |
-| 39 | [Demon Slayer Movie: Mugen Train](https://myanimelist.net/anime/40456) | 40456 |
-| 40 | [Demon Slayer: Entertainment District Arc](https://myanimelist.net/anime/47778) | 47778 |
-| 41 | [Demon Slayer: Kimetsu no Yaiba](https://myanimelist.net/anime/38000) | 38000 |
-| 42 | [Demon Slayer: Kimetsu no Yaiba Hashira Training Arc](https://myanimelist.net/anime/55701) | 55701 |
-| 43 | [Demon Slayer: Kimetsu no Yaiba Infinity Castle](https://myanimelist.net/anime/59192) | 59192 |
-| 44 | [Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc](https://myanimelist.net/anime/51019) | 51019 |
-| 45 | [Eighty Six: 2nd Season](https://myanimelist.net/anime/48569) | 48569 |
-| 46 | [Endo and Kobayashi Live! The Latest on Tsundere Villainess Lieselotte](https://myanimelist.net/anime/50652) | 50652 |
-| 47 | [Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells](https://myanimelist.net/anime/57892) | 57892 |
-| 48 | [Farming Life in Another World](https://myanimelist.net/anime/51462) | 51462 |
-| 49 | [Flowers of Evil](https://myanimelist.net/anime/16201) | 16201 |
-| 50 | [Fool Night](https://myanimelist.net/anime/64459) | 64459 |
-| 51 | [Frieren: Beyond Journey's End](https://myanimelist.net/anime/52991) | 52991 |
-| 52 | [Frieren: Beyond Journey’s End Season 2](https://myanimelist.net/anime/59978) | 59978 |
-| 53 | [Fullmetal Alchemist: Brotherhood](https://myanimelist.net/anime/5114) | 5114 |
-| 54 | [Full-Time Magister](https://myanimelist.net/anime/34300) | 34300 |
-| 55 | [GATE](https://myanimelist.net/anime/28907) | 28907 |
-| 56 | [GATE 2nd Season](https://myanimelist.net/anime/31637) | 31637 |
-| 57 | [Good Bye, Dragon Life.](https://myanimelist.net/anime/58445) | 58445 |
-| 58 | [Grandpa and Grandma Turn Young Again](https://myanimelist.net/anime/56230) | 56230 |
-| 59 | [Grimgar: Ashes and Illusions](https://myanimelist.net/anime/31859) | 31859 |
-| 60 | [Heaven's Memo Pad](https://myanimelist.net/anime/10568) | 10568 |
-| 61 | [Heavenly Delusion](https://myanimelist.net/anime/53393/Tengoku_Daimakyou) | 53393 |
-| 62 | [Heion Sedai no Idaten-tachi](https://myanimelist.net/anime/42625) | 42625 |
-| 63 | [Hello World](https://myanimelist.net/anime/38816) | 38816 |
-| 64 | [Hell's Paradise](https://myanimelist.net/anime/46569) | 46569 |
-| 65 | [Hell’s Paradise Season 2](https://myanimelist.net/anime/55825) | 55825 |
-| 66 | [Hensuki: Are you willing to fall in love with a pervert, as long as she's a cutie?](https://myanimelist.net/anime/39326) | 39326 |
-| 67 | [Horimiya](https://myanimelist.net/anime/42897) | 42897 |
-| 68 | [Horimiya: The Missing Pieces](https://myanimelist.net/anime/54856) | 54856 |
-| 69 | [Human Lost: Ningen Shikkaku](https://myanimelist.net/anime/39584) | 39584 |
-| 70 | [I Parry Everything](https://myanimelist.net/anime/57058) | 57058 |
-| 71 | [I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability](https://myanimelist.net/anime/53516) | 53516 |
-| 72 | [I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability Season 2](https://myanimelist.net/anime/59095) | 59095 |
-| 73 | [I’ll Become a Villainess Who Goes Down in History](https://myanimelist.net/anime/56228) | 56228 |
-| 74 | [If it's for My Daughter, I'd Even Defeat a Demon Lord](https://myanimelist.net/anime/39324) | 39324 |
-| 75 | [I'm Quitting Heroing](https://myanimelist.net/anime/50175) | 50175 |
-| 76 | [Interviews With Monster Girls](https://myanimelist.net/anime/33988) | 33988 |
-| 77 | [Is It Wrong to Try to Pick Up Girls in a Dungeon?](https://myanimelist.net/anime/28121) | 28121 |
-| 78 | [Is It Wrong to Try to Pick Up Girls in a Dungeon? II](https://myanimelist.net/anime/37347) | 37347 |
-| 79 | [Is It Wrong to Try to Pick Up Girls in a Dungeon? III](https://myanimelist.net/anime/40454) | 40454 |
-| 80 | [Ishura](https://myanimelist.net/anime/54449) | 54449 |
-| 81 | [Ishura 2nd Season](https://myanimelist.net/anime/58484) | 58484 |
-| 82 | [JUJUTSU KAISEN](https://myanimelist.net/anime/40748) | 40748 |
-| 83 | [Jujutsu Kaisen 0 Movie](https://myanimelist.net/anime/48561) | 48561 |
-| 84 | [KamiErabi GOD.app](https://myanimelist.net/anime/54798) | 54798 |
-| 85 | [KamiErabi GOD.app Season 2](https://myanimelist.net/anime/56967) | 56967 |
-| 86 | [Kiss Him, Not Me!](https://myanimelist.net/anime/32899) | 32899 |
-| 87 | [Kokkoku](https://myanimelist.net/anime/36548) | 36548 |
-| 88 | [KonoSuba: God's Blessing on This Wonderful World!](https://myanimelist.net/anime/30831) | 30831 |
-| 89 | [KonoSuba: God's Blessing on This Wonderful World! 2](https://myanimelist.net/anime/32937) | 32937 |
-| 90 | [KonoSuba: God's Blessing on This Wonderful World! 3](https://myanimelist.net/anime/49458) | 49458 |
-| 91 | [Last Exile](https://myanimelist.net/anime/97) | 97 |
-| 92 | [Made in Abyss Movie 1: Journey's Dawn](https://myanimelist.net/anime/37514) | 37514 |
-| 93 | [Made in Abyss: The Golden City of the Scorching Sun](https://myanimelist.net/anime/41084) | 41084 |
-| 94 | [Made in Abyss: Wandering Twilight](https://myanimelist.net/anime/37515) | 37515 |
-| 95 | [MAGATSU WAHRHEIT](https://myanimelist.net/anime/37599) | 37599 |
-| 96 | [Magical Girl Site](https://myanimelist.net/anime/36266) | 36266 |
-| 97 | [Maoyu ~ Archenemy & Hero](https://myanimelist.net/anime/14833) | 14833 |
-| 98 | [Mashle: Magic and Muscles](https://myanimelist.net/anime/52211) | 52211 |
-| 99 | [Mashle: Magic and Muscles Season 2](https://myanimelist.net/anime/55813) | 55813 |
-| 100 | [Mieruko-chan](https://myanimelist.net/anime/48483) | 48483 |
-| 101 | [Mushoku Tensei: Jobless Reincarnation](https://myanimelist.net/anime/39535) | 39535 |
-| 102 | [Mushoku Tensei: Jobless Reincarnation Part 2](https://myanimelist.net/anime/45576) | 45576 |
-| 103 | [Mushoku Tensei: Jobless Reincarnation Season 2](https://myanimelist.net/anime/51179) | 51179 |
-| 104 | [Mushoku Tensei: Jobless Reincarnation Season 2 Part 2](https://myanimelist.net/anime/55888) | 55888 |
-| 105 | [Mushoku Tensei: Jobless Reincarnation Season 3](https://myanimelist.net/anime/59193) | 59193 |
-| 106 | [My Instant Death Ability is So Overpowered, No One in This Other World Stands a Chance Against Me!](https://myanimelist.net/anime/53730) | 53730 |
-| 107 | [My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World](https://myanimelist.net/anime/47163) | 47163 |
-| 108 | [My Next Life as a Villainess: All Routes Lead to Doom!](https://myanimelist.net/anime/38555) | 38555 |
-| 109 | [My Next Life as a Villainess: All Routes Lead to Doom! 2nd Season](https://myanimelist.net/anime/42282) | 42282 |
-| 110 | [My Star](https://myanimelist.net/anime/52034) | 52034 |
-| 111 | [My Star: Season 2](https://myanimelist.net/anime/55791) | 55791 |
-| 112 | [My Unique Skill Makes Me OP Even at Level 1](https://myanimelist.net/anime/51764) | 51764 |
-| 113 | [Nanbaka](https://myanimelist.net/anime/30016) | 30016 |
-| 114 | [Ningen Fushin: Adventurers Who Don't Believe in Humanity Will Save the World](https://myanimelist.net/anime/49612) | 49612 |
-| 115 | [Ninja Kamui](https://myanimelist.net/anime/56285) | 56285 |
-| 116 | [No Game No Life: Zero](https://myanimelist.net/anime/33674) | 33674 |
-| 117 | [No Game, No Life](https://myanimelist.net/anime/19815) | 19815 |
-| 118 | [No Longer Allowed In Another World](https://myanimelist.net/anime/52367) | 52367 |
-| 119 | [No. 6](https://myanimelist.net/anime/10161) | 10161 |
-| 120 | [Noblesse](https://myanimelist.net/anime/41345) | 41345 |
-| 121 | [Occult Academy](https://myanimelist.net/anime/6974) | 6974 |
-| 122 | [Odd Taxi](https://myanimelist.net/anime/46102/Odd_Taxi) | 46102 |
-| 123 | [Ojisan in Another World](https://myanimelist.net/anime/49220) | 49220 |
-| 124 | [One Punch Man](https://myanimelist.net/anime/30276) | 30276 |
-| 125 | [One Punch Man 2nd Season](https://myanimelist.net/anime/34134) | 34134 |
-| 126 | [One Punch Man 2nd Season Specials](https://myanimelist.net/anime/39705) | 39705 |
-| 127 | [One-Punch Man Season 3](https://myanimelist.net/anime/52807) | 52807 |
-| 128 | [Orange](https://myanimelist.net/anime/32729) | 32729 |
-| 129 | [Our Dating Story: The Experienced You and The Inexperienced Me, Kimizero](https://myanimelist.net/anime/52990) | 52990 |
-| 130 | [Our Last Crusade or the Rise of a New World](https://myanimelist.net/anime/40595) | 40595 |
-| 131 | [Overlord](https://myanimelist.net/anime/29803) | 29803 |
-| 132 | [Overlord II](https://myanimelist.net/anime/35073) | 35073 |
-| 133 | [Overlord III](https://myanimelist.net/anime/37675) | 37675 |
-| 134 | [Overlord: The Sacred Kingdom](https://myanimelist.net/anime/48896) | 48896 |
-| 135 | [Parasyte -the maxim-](https://myanimelist.net/anime/22535) | 22535 |
-| 136 | [Punch Line](https://myanimelist.net/anime/28617) | 28617 |
-| 137 | [Quanzhi Fashi 5th Season](https://myanimelist.net/anime/48941) | 48941 |
-| 138 | [Quanzhi Fashi II](https://myanimelist.net/anime/36318) | 36318 |
-| 139 | [Quanzhi Fashi III](https://myanimelist.net/anime/38528) | 38528 |
-| 140 | [Quanzhi Fashi IV](https://myanimelist.net/anime/40005) | 40005 |
-| 141 | [Ragna Crimson](https://myanimelist.net/anime/51297) | 51297 |
-| 142 | [Ranking of Kings](https://myanimelist.net/anime/40834) | 40834 |
-| 143 | [Ranking of Kings: The Treasure Chest of Courage](https://myanimelist.net/anime/52657) | 52657 |
-| 144 | [Rascal Does Not Dream of Bunny Girl Senpai](https://myanimelist.net/anime/37450) | 37450 |
-| 145 | [Re:Monster](https://myanimelist.net/anime/56690) | 56690 |
-| 146 | [Re:Zero kara Hajimeru Isekai Seikatsu - Memory Snow](https://myanimelist.net/anime/36286) | 36286 |
-| 147 | [Re:ZERO -Starting Life in Another World-](https://myanimelist.net/anime/31240) | 31240 |
-| 148 | [Re:ZERO -Starting Life in Another World- Season 2](https://myanimelist.net/anime/39587) | 39587 |
-| 149 | [Re:ZERO -Starting Life in Another World- Season 2 Part 2](https://myanimelist.net/anime/42203) | 42203 |
-| 150 | [Re:ZERO -Starting Life in Another World- Season 3](https://myanimelist.net/anime/54857) | 54857 |
-| 151 | [Re:ZERO -Starting Life in Another World- Season 4](https://myanimelist.net/anime/61316) | 61316 |
-| 152 | [Re:ZERO -Starting Life in Another World- The Frozen Bond](https://myanimelist.net/anime/38414) | 38414 |
-| 153 | [Reborn to Master the Blade: From Hero-King to Extraordinary Squire](https://myanimelist.net/anime/50481) | 50481 |
-| 154 | [Record of Ragnarok](https://myanimelist.net/anime/44942) | 44942 |
-| 155 | [Record of Ragnarok II](https://myanimelist.net/anime/49618) | 49618 |
-| 156 | [Record of Ragnarok II Part 2](https://myanimelist.net/anime/55454) | 55454 |
-| 157 | [Rent-a-Girlfriend](https://myanimelist.net/anime/40839) | 40839 |
-| 158 | [Rent-A-Girlfriend 2nd Season](https://myanimelist.net/anime/42963) | 42963 |
-| 159 | [Rent-a-Girlfriend Season 3](https://myanimelist.net/anime/53050) | 53050 |
-| 160 | [Riddle Story of Devil](https://myanimelist.net/anime/19429) | 19429 |
-| 161 | [Sacrificial Princess and the King of Beasts](https://myanimelist.net/anime/46422) | 46422 |
-| 162 | [Saga of Tanya the Evil: The Movie](https://myanimelist.net/anime/37055) | 37055 |
-| 163 | [Sakamoto Days](https://myanimelist.net/anime/58939) | 58939 |
-| 164 | [Sakamoto Days Part 2](https://myanimelist.net/anime/60285) | 60285 |
-| 165 | [Shiki](https://myanimelist.net/anime/7724) | 7724 |
-| 166 | [Shironeko Project ZERO CHRONICLE](https://myanimelist.net/anime/38843) | 38843 |
-| 167 | [Skeleton Knight in Another World](https://myanimelist.net/anime/48760) | 48760 |
-| 168 | [Sky Blue](https://myanimelist.net/anime/548) | 548 |
-| 169 | [Solo Leveling](https://myanimelist.net/anime/52299) | 52299 |
-| 170 | [Solo Leveling Season 2: Arise from the Shadow](https://myanimelist.net/anime/58567) | 58567 |
-| 171 | [Solo Leveling: Specials](https://myanimelist.net/anime/58224) | 58224 |
-| 172 | [Somali and the Forest Spirit](https://myanimelist.net/anime/39575) | 39575 |
-| 173 | [Sonny Boy](https://myanimelist.net/anime/48849) | 48849 |
-| 174 | [Spy x Family Season 2](https://myanimelist.net/anime/53887) | 53887 |
-| 175 | [Steins;Gate](https://myanimelist.net/anime/9253/Steins_Gate?cat=anime) | 9253 |
-| 176 | [Summer Time Rendering](https://myanimelist.net/anime/47194) | 47194 |
-| 177 | [Summoned to Another World for a Second Time](https://myanimelist.net/anime/50220) | 50220 |
-| 178 | [Suppose a Kid from the Last Dungeon Boonies moved to a starter town?](https://myanimelist.net/anime/40594) | 40594 |
-| 179 | [Suzume’s Door-Locking](https://myanimelist.net/anime/50594) | 50594 |
-| 180 | [Sword Art Online](https://myanimelist.net/anime/11757) | 11757 |
-| 181 | [Sword Art Online Alicization War of Underworld](https://myanimelist.net/anime/39597) | 39597 |
-| 182 | [Sword Art Online II](https://myanimelist.net/anime/21881) | 21881 |
-| 183 | [Sword Art Online the Movie -Ordinal Scale-](https://myanimelist.net/anime/31765) | 31765 |
-| 184 | [Sword Art Online: Alicization](https://myanimelist.net/anime/36474) | 36474 |
-| 185 | [Sword Gai The Animation](https://myanimelist.net/anime/27783) | 27783 |
-| 186 | [Sword Gai The Animation Part II](https://myanimelist.net/anime/37655) | 37655 |
-| 187 | [Sword of the Demon Hunter: Kijin Gentosho](https://myanimelist.net/anime/49778) | 49778 |
-| 188 | [Teogonia](https://myanimelist.net/anime/58614) | 58614 |
-| 189 | [Terra Formars](https://myanimelist.net/anime/22687) | 22687 |
-| 190 | [That Time I Got Reincarnated as a Slime](https://myanimelist.net/anime/37430) | 37430 |
-| 191 | [That Time I Got Reincarnated as a Slime 2nd Season Part 2](https://myanimelist.net/anime/41487) | 41487 |
-| 192 | [That Time I Got Reincarnated as a Slime Season 2](https://myanimelist.net/anime/39551) | 39551 |
-| 193 | [That Time I Got Reincarnated as a Slime Season 3](https://myanimelist.net/anime/53580) | 53580 |
-| 194 | [That Time I Got Reincarnated as a Slime Season 4](https://myanimelist.net/anime/59970) | 59970 |
-| 195 | [That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea](https://myanimelist.net/anime/59971) | 59971 |
-| 196 | [That Time I Got Reincarnated as a Slime: Visions of Coleus](https://myanimelist.net/anime/54565) | 54565 |
-| 197 | [The Aristocrat's Otherworldly Adventure: Serving Gods Who Go Too Far](https://myanimelist.net/anime/52608) | 52608 |
-| 198 | [The Beginning After the End](https://myanimelist.net/anime/60146) | 60146 |
-| 199 | [The Boy and the Beast](https://myanimelist.net/anime/28805) | 28805 |
-| 200 | [The Children of Shiunji Family](https://myanimelist.net/anime/58131) | 58131 |
-| 201 | [The Dawn of the Witch](https://myanimelist.net/anime/48842) | 48842 |
-| 202 | [The Demon Slayer: Kimetsu no Yaiba Mugen Train Arc TV](https://myanimelist.net/anime/49926) | 49926 |
-| 203 | [The Elusive Samurai](https://myanimelist.net/anime/54724) | 54724 |
-| 204 | [The Eminence in Shadow](https://myanimelist.net/anime/48316) | 48316 |
-| 205 | [The Eminence in Shadow Season 2](https://myanimelist.net/anime/54595) | 54595 |
-| 206 | [The Familiar of Zero](https://myanimelist.net/anime/1195) | 1195 |
-| 207 | [The Familiar of Zero: Knight of the Twin Moons](https://myanimelist.net/anime/1840) | 1840 |
-| 208 | [The Faraway Paladin: The Lord of Rust Mountains](https://myanimelist.net/anime/50664) | 50664 |
-| 209 | [The Fruit of Grisaia](https://myanimelist.net/anime/17729) | 17729 |
-| 210 | [The Genius Prince's Guide to Raising a Nation Out of Debt](https://myanimelist.net/anime/47159) | 47159 |
-| 211 | [The God of High School](https://myanimelist.net/anime/41353) | 41353 |
-| 212 | [The Greatest Demon Lord Is Reborn as a Typical Nobody](https://myanimelist.net/anime/48415) | 48415 |
-| 213 | [The Healer Who Was Banished From His Party, Is, in Fact, the Strongest](https://myanimelist.net/anime/57944) | 57944 |
-| 214 | [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://myanimelist.net/anime/52736) | 52736 |
-| 215 | [The Most Heretical Last Boss Queen: From Villainess to Savior](https://myanimelist.net/anime/53438) | 53438 |
-| 216 | [The Most Notorious "Talker" Runs the World's Greatest Clan](https://myanimelist.net/anime/58714) | 58714 |
-| 217 | [The New Gate](https://myanimelist.net/anime/57100) | 57100 |
-| 218 | [The Promised Neverland](https://myanimelist.net/anime/37779) | 37779 |
-| 219 | [The Promised Neverland: 2nd Season](https://myanimelist.net/anime/39617) | 39617 |
-| 220 | [The Quintessential Quintuplets](https://myanimelist.net/anime/38101) | 38101 |
-| 221 | [The Quintessential Quintuplets 2](https://myanimelist.net/anime/39783) | 39783 |
-| 222 | [The Quintessential Quintuplets: The Movie](https://myanimelist.net/anime/48548) | 48548 |
-| 223 | [The Quintessential Quintuplets~](https://myanimelist.net/anime/54915) | 54915 |
-| 224 | [The Reason Why Raeliana Ended up at the Duke's Mansion](https://myanimelist.net/anime/52308) | 52308 |
-| 225 | [The Rising of the Shield Hero](https://myanimelist.net/anime/35790) | 35790 |
-| 226 | [The Rising of the Shield Hero 2nd Season](https://myanimelist.net/anime/40356) | 40356 |
-| 227 | [The Saga of Tanya the Evil](https://myanimelist.net/anime/32615) | 32615 |
-| 228 | [The Summer Hikaru Died](https://myanimelist.net/anime/58913) | 58913 |
-| 229 | [The Tale of the Princess Kaguya](https://myanimelist.net/anime/16664) | 16664 |
-| 230 | [The Unaware Atelier Master](https://myanimelist.net/anime/60140) | 60140 |
-| 231 | [The Unwanted Undead Adventurer](https://myanimelist.net/anime/51648) | 51648 |
-| 232 | [To Every You I've Loved Before](https://myanimelist.net/anime/49834) | 49834 |
-| 233 | [To Me, The One Who Loved You](https://myanimelist.net/anime/49835) | 49835 |
-| 234 | [Tokyo Ghoul](https://myanimelist.net/anime/22319) | 22319 |
-| 235 | [Tokyo Ghoul √A](https://myanimelist.net/anime/27899) | 27899 |
-| 236 | [Tokyo Ghoul:re](https://myanimelist.net/anime/36511) | 36511 |
-| 237 | [Tokyo Revengers](https://myanimelist.net/anime/42249) | 42249 |
-| 238 | [Tokyo Revengers: Christmas Showdown](https://myanimelist.net/anime/50608) | 50608 |
-| 239 | [Tokyo Revengers: Tenjiku-hen](https://myanimelist.net/anime/54918) | 54918 |
-| 240 | [Tower of God](https://myanimelist.net/anime/40221) | 40221 |
-| 241 | [Tower of God Season 2](https://myanimelist.net/anime/52635) | 52635 |
-| 242 | [Tower of God Season 2: Workshop Battle](https://myanimelist.net/anime/59989) | 59989 |
-| 243 | [Tsukimichi -Moonlit Fantasy-](https://myanimelist.net/anime/43523) | 43523 |
-| 244 | [Tsukimichi -Moonlit Fantasy- Season 2](https://myanimelist.net/anime/49889) | 49889 |
-| 245 | [Undead Murder Farce](https://myanimelist.net/anime/54790) | 54790 |
-| 246 | [Valkyrie Drive: Mermaid](https://myanimelist.net/anime/30385) | 30385 |
-| 247 | [Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord](https://myanimelist.net/anime/54837) | 54837 |
-| 248 | [Vinland Saga](https://myanimelist.net/anime/37521) | 37521 |
-| 249 | [Why Does Nobody Remember Me in This World?](https://myanimelist.net/anime/56062) | 56062 |
-| 250 | [Yamada-kun and the Seven Witches](https://myanimelist.net/anime/28677) | 28677 |
-| 251 | [Zom 100: Bucket List of the Dead](https://myanimelist.net/anime/54112) | 54112 |
-
+| 19 | Avatar Aang: The Last Airbender (no MAL page) | Not on MAL |
+| 20 | Avatar: Seven Havens (no MAL page) | Not on MAL |
+| 21 | [Black Clover](https://myanimelist.net/anime/34572) | 34572 |
+| 22 | [Black Summoner](https://myanimelist.net/anime/51064) | 51064 |
+| 23 | [Boarding School Juliet](https://myanimelist.net/anime/37475) | 37475 |
+| 24 | [BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense 2nd Season](https://myanimelist.net/anime/41514) | 41514 |
+| 25 | [Bokurano](https://myanimelist.net/anime/1690) | 1690 |
+| 26 | [Botan Kamiina Fully Blossoms When Drunk](https://myanimelist.net/anime/61186) | 61186 |
+| 27 | [Cautious Hero: The Hero Is Overpowered but Overly Cautious](https://myanimelist.net/anime/38659) | 38659 |
+| 28 | [Chain Chronicle: The Light of Haecceitas](https://myanimelist.net/anime/28833) | 28833 |
+| 29 | [Chillin' in Another World with Level 2 Super Cheat Powers](https://myanimelist.net/anime/56923) | 56923 |
+| 30 | [Citrus](https://myanimelist.net/anime/34382) | 34382 |
+| 31 | [Classroom of the Elite](https://myanimelist.net/anime/35507) | 35507 |
+| 32 | [Classroom of the Elite 2nd Season](https://myanimelist.net/anime/51096) | 51096 |
+| 33 | [Classroom of the Elite III](https://myanimelist.net/anime/51180) | 51180 |
+| 34 | [Clevatess](https://myanimelist.net/anime/59205) | 59205 |
+| 35 | [Clevatess Season 2](https://myanimelist.net/anime/62513) | 62513 |
+| 36 | [Code Geass: Lelouch of the Rebellion](https://myanimelist.net/anime/1575) | 1575 |
+| 37 | [Dan Da Dan](https://myanimelist.net/anime/57334) | 57334 |
+| 38 | [Dan Da Dan Season 2](https://myanimelist.net/anime/60543) | 60543 |
+| 39 | [Death Note](https://myanimelist.net/anime/1535) | 1535 |
+| 40 | [Demon Lord 2099](https://myanimelist.net/anime/54853) | 54853 |
+| 41 | [Demon Slayer Movie: Mugen Train](https://myanimelist.net/anime/40456) | 40456 |
+| 42 | [Demon Slayer: Entertainment District Arc](https://myanimelist.net/anime/47778) | 47778 |
+| 43 | [Demon Slayer: Kimetsu no Yaiba](https://myanimelist.net/anime/38000) | 38000 |
+| 44 | [Demon Slayer: Kimetsu no Yaiba Hashira Training Arc](https://myanimelist.net/anime/55701) | 55701 |
+| 45 | [Demon Slayer: Kimetsu no Yaiba Infinity Castle](https://myanimelist.net/anime/59192) | 59192 |
+| 46 | [Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc](https://myanimelist.net/anime/51019) | 51019 |
+| 47 | [Eighty Six: 2nd Season](https://myanimelist.net/anime/48569) | 48569 |
+| 48 | [Endo and Kobayashi Live! The Latest on Tsundere Villainess Lieselotte](https://myanimelist.net/anime/50652) | 50652 |
+| 49 | [Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells](https://myanimelist.net/anime/57892) | 57892 |
+| 50 | [Farming Life in Another World](https://myanimelist.net/anime/51462) | 51462 |
+| 51 | [Flowers of Evil](https://myanimelist.net/anime/16201) | 16201 |
+| 52 | [Fool Night](https://myanimelist.net/anime/64459) | 64459 |
+| 53 | [Frieren: Beyond Journey's End](https://myanimelist.net/anime/52991) | 52991 |
+| 54 | [Frieren: Beyond Journey’s End Season 2](https://myanimelist.net/anime/59978) | 59978 |
+| 55 | [Fullmetal Alchemist: Brotherhood](https://myanimelist.net/anime/5114) | 5114 |
+| 56 | [Full-Time Magister](https://myanimelist.net/anime/34300) | 34300 |
+| 57 | [GATE](https://myanimelist.net/anime/28907) | 28907 |
+| 58 | [GATE 2nd Season](https://myanimelist.net/anime/31637) | 31637 |
+| 59 | [Good Bye, Dragon Life.](https://myanimelist.net/anime/58445) | 58445 |
+| 60 | [Grandpa and Grandma Turn Young Again](https://myanimelist.net/anime/56230) | 56230 |
+| 61 | [Grimgar: Ashes and Illusions](https://myanimelist.net/anime/31859) | 31859 |
+| 62 | [Heaven's Memo Pad](https://myanimelist.net/anime/10568) | 10568 |
+| 63 | [Heavenly Delusion](https://myanimelist.net/anime/53393/Tengoku_Daimakyou) | 53393 |
+| 64 | [Heion Sedai no Idaten-tachi](https://myanimelist.net/anime/42625) | 42625 |
+| 65 | [Hello World](https://myanimelist.net/anime/38816) | 38816 |
+| 66 | [Hell's Paradise](https://myanimelist.net/anime/46569) | 46569 |
+| 67 | [Hell’s Paradise Season 2](https://myanimelist.net/anime/55825) | 55825 |
+| 68 | [Hensuki: Are you willing to fall in love with a pervert, as long as she's a cutie?](https://myanimelist.net/anime/39326) | 39326 |
+| 69 | [Horimiya](https://myanimelist.net/anime/42897) | 42897 |
+| 70 | [Horimiya: The Missing Pieces](https://myanimelist.net/anime/54856) | 54856 |
+| 71 | [Human Lost: Ningen Shikkaku](https://myanimelist.net/anime/39584) | 39584 |
+| 72 | [I Parry Everything](https://myanimelist.net/anime/57058) | 57058 |
+| 73 | [I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability](https://myanimelist.net/anime/53516) | 53516 |
+| 74 | [I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability Season 2](https://myanimelist.net/anime/59095) | 59095 |
+| 75 | [I’ll Become a Villainess Who Goes Down in History](https://myanimelist.net/anime/56228) | 56228 |
+| 76 | [If it's for My Daughter, I'd Even Defeat a Demon Lord](https://myanimelist.net/anime/39324) | 39324 |
+| 77 | [I'm Quitting Heroing](https://myanimelist.net/anime/50175) | 50175 |
+| 78 | [Interviews With Monster Girls](https://myanimelist.net/anime/33988) | 33988 |
+| 79 | [Is It Wrong to Try to Pick Up Girls in a Dungeon?](https://myanimelist.net/anime/28121) | 28121 |
+| 80 | [Is It Wrong to Try to Pick Up Girls in a Dungeon? II](https://myanimelist.net/anime/37347) | 37347 |
+| 81 | [Is It Wrong to Try to Pick Up Girls in a Dungeon? III](https://myanimelist.net/anime/40454) | 40454 |
+| 82 | [Ishura](https://myanimelist.net/anime/54449) | 54449 |
+| 83 | [Ishura 2nd Season](https://myanimelist.net/anime/58484) | 58484 |
+| 84 | [JUJUTSU KAISEN](https://myanimelist.net/anime/40748) | 40748 |
+| 85 | [Jujutsu Kaisen 0 Movie](https://myanimelist.net/anime/48561) | 48561 |
+| 86 | [KamiErabi GOD.app](https://myanimelist.net/anime/54798) | 54798 |
+| 87 | [KamiErabi GOD.app Season 2](https://myanimelist.net/anime/56967) | 56967 |
+| 88 | [Kiss Him, Not Me!](https://myanimelist.net/anime/32899) | 32899 |
+| 89 | [Kokkoku](https://myanimelist.net/anime/36548) | 36548 |
+| 90 | [KonoSuba: God's Blessing on This Wonderful World!](https://myanimelist.net/anime/30831) | 30831 |
+| 91 | [KonoSuba: God's Blessing on This Wonderful World! 2](https://myanimelist.net/anime/32937) | 32937 |
+| 92 | [KonoSuba: God's Blessing on This Wonderful World! 3](https://myanimelist.net/anime/49458) | 49458 |
+| 93 | [Last Exile](https://myanimelist.net/anime/97) | 97 |
+| 94 | [Made in Abyss Movie 1: Journey's Dawn](https://myanimelist.net/anime/37514) | 37514 |
+| 95 | [Made in Abyss: The Golden City of the Scorching Sun](https://myanimelist.net/anime/41084) | 41084 |
+| 96 | [Made in Abyss: Wandering Twilight](https://myanimelist.net/anime/37515) | 37515 |
+| 97 | [MAGATSU WAHRHEIT](https://myanimelist.net/anime/37599) | 37599 |
+| 98 | [Magical Girl Site](https://myanimelist.net/anime/36266) | 36266 |
+| 99 | [Maoyu ~ Archenemy & Hero](https://myanimelist.net/anime/14833) | 14833 |
+| 100 | [Mashle: Magic and Muscles](https://myanimelist.net/anime/52211) | 52211 |
+| 101 | [Mashle: Magic and Muscles Season 2](https://myanimelist.net/anime/55813) | 55813 |
+| 102 | [Mieruko-chan](https://myanimelist.net/anime/48483) | 48483 |
+| 103 | [Mushoku Tensei: Jobless Reincarnation](https://myanimelist.net/anime/39535) | 39535 |
+| 104 | [Mushoku Tensei: Jobless Reincarnation Part 2](https://myanimelist.net/anime/45576) | 45576 |
+| 105 | [Mushoku Tensei: Jobless Reincarnation Season 2](https://myanimelist.net/anime/51179) | 51179 |
+| 106 | [Mushoku Tensei: Jobless Reincarnation Season 2 Part 2](https://myanimelist.net/anime/55888) | 55888 |
+| 107 | [Mushoku Tensei: Jobless Reincarnation Season 3](https://myanimelist.net/anime/59193) | 59193 |
+| 108 | [My Instant Death Ability is So Overpowered, No One in This Other World Stands a Chance Against Me!](https://myanimelist.net/anime/53730) | 53730 |
+| 109 | [My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World](https://myanimelist.net/anime/47163) | 47163 |
+| 110 | [My Next Life as a Villainess: All Routes Lead to Doom!](https://myanimelist.net/anime/38555) | 38555 |
+| 111 | [My Next Life as a Villainess: All Routes Lead to Doom! 2nd Season](https://myanimelist.net/anime/42282) | 42282 |
+| 112 | [My Star](https://myanimelist.net/anime/52034) | 52034 |
+| 113 | [My Star: Season 2](https://myanimelist.net/anime/55791) | 55791 |
+| 114 | [My Unique Skill Makes Me OP Even at Level 1](https://myanimelist.net/anime/51764) | 51764 |
+| 115 | [Nanbaka](https://myanimelist.net/anime/30016) | 30016 |
+| 116 | [Ningen Fushin: Adventurers Who Don't Believe in Humanity Will Save the World](https://myanimelist.net/anime/49612) | 49612 |
+| 117 | [Ninja Kamui](https://myanimelist.net/anime/56285) | 56285 |
+| 118 | [No Game No Life: Zero](https://myanimelist.net/anime/33674) | 33674 |
+| 119 | [No Game, No Life](https://myanimelist.net/anime/19815) | 19815 |
+| 120 | [No Longer Allowed In Another World](https://myanimelist.net/anime/52367) | 52367 |
+| 121 | [No. 6](https://myanimelist.net/anime/10161) | 10161 |
+| 122 | [Noblesse](https://myanimelist.net/anime/41345) | 41345 |
+| 123 | [Occult Academy](https://myanimelist.net/anime/6974) | 6974 |
+| 124 | [Odd Taxi](https://myanimelist.net/anime/46102/Odd_Taxi) | 46102 |
+| 125 | [Ojisan in Another World](https://myanimelist.net/anime/49220) | 49220 |
+| 126 | [One Punch Man](https://myanimelist.net/anime/30276) | 30276 |
+| 127 | [One Punch Man 2nd Season](https://myanimelist.net/anime/34134) | 34134 |
+| 128 | [One Punch Man 2nd Season Specials](https://myanimelist.net/anime/39705) | 39705 |
+| 129 | [One-Punch Man Season 3](https://myanimelist.net/anime/52807) | 52807 |
+| 130 | [Orange](https://myanimelist.net/anime/32729) | 32729 |
+| 131 | [Our Dating Story: The Experienced You and The Inexperienced Me, Kimizero](https://myanimelist.net/anime/52990) | 52990 |
+| 132 | [Our Last Crusade or the Rise of a New World](https://myanimelist.net/anime/40595) | 40595 |
+| 133 | [Overlord](https://myanimelist.net/anime/29803) | 29803 |
+| 134 | [Overlord II](https://myanimelist.net/anime/35073) | 35073 |
+| 135 | [Overlord III](https://myanimelist.net/anime/37675) | 37675 |
+| 136 | [Overlord: The Sacred Kingdom](https://myanimelist.net/anime/48896) | 48896 |
+| 137 | [Parasyte -the maxim-](https://myanimelist.net/anime/22535) | 22535 |
+| 138 | [Punch Line](https://myanimelist.net/anime/28617) | 28617 |
+| 139 | [Quanzhi Fashi 5th Season](https://myanimelist.net/anime/48941) | 48941 |
+| 140 | [Quanzhi Fashi II](https://myanimelist.net/anime/36318) | 36318 |
+| 141 | [Quanzhi Fashi III](https://myanimelist.net/anime/38528) | 38528 |
+| 142 | [Quanzhi Fashi IV](https://myanimelist.net/anime/40005) | 40005 |
+| 143 | [Ragna Crimson](https://myanimelist.net/anime/51297) | 51297 |
+| 144 | [Ranking of Kings](https://myanimelist.net/anime/40834) | 40834 |
+| 145 | [Ranking of Kings: The Treasure Chest of Courage](https://myanimelist.net/anime/52657) | 52657 |
+| 146 | [Rascal Does Not Dream of Bunny Girl Senpai](https://myanimelist.net/anime/37450) | 37450 |
+| 147 | [Re:Monster](https://myanimelist.net/anime/56690) | 56690 |
+| 148 | [Re:Zero kara Hajimeru Isekai Seikatsu - Memory Snow](https://myanimelist.net/anime/36286) | 36286 |
+| 149 | [Re:ZERO -Starting Life in Another World-](https://myanimelist.net/anime/31240) | 31240 |
+| 150 | [Re:ZERO -Starting Life in Another World- Season 2](https://myanimelist.net/anime/39587) | 39587 |
+| 151 | [Re:ZERO -Starting Life in Another World- Season 2 Part 2](https://myanimelist.net/anime/42203) | 42203 |
+| 152 | [Re:ZERO -Starting Life in Another World- Season 3](https://myanimelist.net/anime/54857) | 54857 |
+| 153 | [Re:ZERO -Starting Life in Another World- Season 4](https://myanimelist.net/anime/61316) | 61316 |
+| 154 | [Re:ZERO -Starting Life in Another World- The Frozen Bond](https://myanimelist.net/anime/38414) | 38414 |
+| 155 | [Reborn to Master the Blade: From Hero-King to Extraordinary Squire](https://myanimelist.net/anime/50481) | 50481 |
+| 156 | [Record of Ragnarok](https://myanimelist.net/anime/44942) | 44942 |
+| 157 | [Record of Ragnarok II](https://myanimelist.net/anime/49618) | 49618 |
+| 158 | [Record of Ragnarok II Part 2](https://myanimelist.net/anime/55454) | 55454 |
+| 159 | [Rent-a-Girlfriend](https://myanimelist.net/anime/40839) | 40839 |
+| 160 | [Rent-A-Girlfriend 2nd Season](https://myanimelist.net/anime/42963) | 42963 |
+| 161 | [Rent-a-Girlfriend Season 3](https://myanimelist.net/anime/53050) | 53050 |
+| 162 | [Riddle Story of Devil](https://myanimelist.net/anime/19429) | 19429 |
+| 163 | [Sacrificial Princess and the King of Beasts](https://myanimelist.net/anime/46422) | 46422 |
+| 164 | [Saga of Tanya the Evil: The Movie](https://myanimelist.net/anime/37055) | 37055 |
+| 165 | [Sakamoto Days](https://myanimelist.net/anime/58939) | 58939 |
+| 166 | [Sakamoto Days Part 2](https://myanimelist.net/anime/60285) | 60285 |
+| 167 | [Shiki](https://myanimelist.net/anime/7724) | 7724 |
+| 168 | [Shironeko Project ZERO CHRONICLE](https://myanimelist.net/anime/38843) | 38843 |
+| 169 | [Skeleton Knight in Another World](https://myanimelist.net/anime/48760) | 48760 |
+| 170 | [Sky Blue](https://myanimelist.net/anime/548) | 548 |
+| 171 | [Solo Leveling](https://myanimelist.net/anime/52299) | 52299 |
+| 172 | [Solo Leveling Season 2: Arise from the Shadow](https://myanimelist.net/anime/58567) | 58567 |
+| 173 | [Solo Leveling: Specials](https://myanimelist.net/anime/58224) | 58224 |
+| 174 | [Somali and the Forest Spirit](https://myanimelist.net/anime/39575) | 39575 |
+| 175 | [Sonny Boy](https://myanimelist.net/anime/48849) | 48849 |
+| 176 | [Spy x Family Season 2](https://myanimelist.net/anime/53887) | 53887 |
+| 177 | [Steins;Gate](https://myanimelist.net/anime/9253/Steins_Gate?cat=anime) | 9253 |
+| 178 | [Summer Time Rendering](https://myanimelist.net/anime/47194) | 47194 |
+| 179 | [Summoned to Another World for a Second Time](https://myanimelist.net/anime/50220) | 50220 |
+| 180 | [Suppose a Kid from the Last Dungeon Boonies moved to a starter town?](https://myanimelist.net/anime/40594) | 40594 |
+| 181 | [Suzume’s Door-Locking](https://myanimelist.net/anime/50594) | 50594 |
+| 182 | [Sword Art Online](https://myanimelist.net/anime/11757) | 11757 |
+| 183 | [Sword Art Online Alicization War of Underworld](https://myanimelist.net/anime/39597) | 39597 |
+| 184 | [Sword Art Online II](https://myanimelist.net/anime/21881) | 21881 |
+| 185 | [Sword Art Online the Movie -Ordinal Scale-](https://myanimelist.net/anime/31765) | 31765 |
+| 186 | [Sword Art Online: Alicization](https://myanimelist.net/anime/36474) | 36474 |
+| 187 | [Sword Gai The Animation](https://myanimelist.net/anime/27783) | 27783 |
+| 188 | [Sword Gai The Animation Part II](https://myanimelist.net/anime/37655) | 37655 |
+| 189 | [Sword of the Demon Hunter: Kijin Gentosho](https://myanimelist.net/anime/49778) | 49778 |
+| 190 | [Teogonia](https://myanimelist.net/anime/58614) | 58614 |
+| 191 | [Terra Formars](https://myanimelist.net/anime/22687) | 22687 |
+| 192 | [That Time I Got Reincarnated as a Slime](https://myanimelist.net/anime/37430) | 37430 |
+| 193 | [That Time I Got Reincarnated as a Slime 2nd Season Part 2](https://myanimelist.net/anime/41487) | 41487 |
+| 194 | [That Time I Got Reincarnated as a Slime Season 2](https://myanimelist.net/anime/39551) | 39551 |
+| 195 | [That Time I Got Reincarnated as a Slime Season 3](https://myanimelist.net/anime/53580) | 53580 |
+| 196 | [That Time I Got Reincarnated as a Slime Season 4](https://myanimelist.net/anime/59970) | 59970 |
+| 197 | [That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea](https://myanimelist.net/anime/59971) | 59971 |
+| 198 | [That Time I Got Reincarnated as a Slime: Visions of Coleus](https://myanimelist.net/anime/54565) | 54565 |
+| 199 | [The Aristocrat's Otherworldly Adventure: Serving Gods Who Go Too Far](https://myanimelist.net/anime/52608) | 52608 |
+| 200 | [The Beginning After the End](https://myanimelist.net/anime/60146) | 60146 |
+| 201 | [The Boy and the Beast](https://myanimelist.net/anime/28805) | 28805 |
+| 202 | [The Children of Shiunji Family](https://myanimelist.net/anime/58131) | 58131 |
+| 203 | [The Dawn of the Witch](https://myanimelist.net/anime/48842) | 48842 |
+| 204 | [The Demon Slayer: Kimetsu no Yaiba Mugen Train Arc TV](https://myanimelist.net/anime/49926) | 49926 |
+| 205 | [The Elusive Samurai](https://myanimelist.net/anime/54724) | 54724 |
+| 206 | [The Eminence in Shadow](https://myanimelist.net/anime/48316) | 48316 |
+| 207 | [The Eminence in Shadow Season 2](https://myanimelist.net/anime/54595) | 54595 |
+| 208 | [The Familiar of Zero](https://myanimelist.net/anime/1195) | 1195 |
+| 209 | [The Familiar of Zero: Knight of the Twin Moons](https://myanimelist.net/anime/1840) | 1840 |
+| 210 | [The Faraway Paladin: The Lord of Rust Mountains](https://myanimelist.net/anime/50664) | 50664 |
+| 211 | [The Fruit of Grisaia](https://myanimelist.net/anime/17729) | 17729 |
+| 212 | [The Genius Prince's Guide to Raising a Nation Out of Debt](https://myanimelist.net/anime/47159) | 47159 |
+| 213 | [The God of High School](https://myanimelist.net/anime/41353) | 41353 |
+| 214 | [The Greatest Demon Lord Is Reborn as a Typical Nobody](https://myanimelist.net/anime/48415) | 48415 |
+| 215 | [The Healer Who Was Banished From His Party, Is, in Fact, the Strongest](https://myanimelist.net/anime/57944) | 57944 |
+| 216 | [The Magical Revolution of the Reincarnated Princess and the Genius Young Lady](https://myanimelist.net/anime/52736) | 52736 |
+| 217 | [The Most Heretical Last Boss Queen: From Villainess to Savior](https://myanimelist.net/anime/53438) | 53438 |
+| 218 | [The Most Notorious "Talker" Runs the World's Greatest Clan](https://myanimelist.net/anime/58714) | 58714 |
+| 219 | [The New Gate](https://myanimelist.net/anime/57100) | 57100 |
+| 220 | [The Promised Neverland](https://myanimelist.net/anime/37779) | 37779 |
+| 221 | [The Promised Neverland: 2nd Season](https://myanimelist.net/anime/39617) | 39617 |
+| 222 | [The Quintessential Quintuplets](https://myanimelist.net/anime/38101) | 38101 |
+| 223 | [The Quintessential Quintuplets 2](https://myanimelist.net/anime/39783) | 39783 |
+| 224 | [The Quintessential Quintuplets: The Movie](https://myanimelist.net/anime/48548) | 48548 |
+| 225 | [The Quintessential Quintuplets~](https://myanimelist.net/anime/54915) | 54915 |
+| 226 | [The Reason Why Raeliana Ended up at the Duke's Mansion](https://myanimelist.net/anime/52308) | 52308 |
+| 227 | [The Rising of the Shield Hero](https://myanimelist.net/anime/35790) | 35790 |
+| 228 | [The Rising of the Shield Hero 2nd Season](https://myanimelist.net/anime/40356) | 40356 |
+| 229 | [The Saga of Tanya the Evil](https://myanimelist.net/anime/32615) | 32615 |
+| 230 | [The Summer Hikaru Died](https://myanimelist.net/anime/58913) | 58913 |
+| 231 | [The Tale of the Princess Kaguya](https://myanimelist.net/anime/16664) | 16664 |
+| 232 | [The Unaware Atelier Master](https://myanimelist.net/anime/60140) | 60140 |
+| 233 | [The Unwanted Undead Adventurer](https://myanimelist.net/anime/51648) | 51648 |
+| 234 | [To Every You I've Loved Before](https://myanimelist.net/anime/49834) | 49834 |
+| 235 | [To Me, The One Who Loved You](https://myanimelist.net/anime/49835) | 49835 |
+| 236 | [Tokyo Ghoul](https://myanimelist.net/anime/22319) | 22319 |
+| 237 | [Tokyo Ghoul √A](https://myanimelist.net/anime/27899) | 27899 |
+| 238 | [Tokyo Ghoul:re](https://myanimelist.net/anime/36511) | 36511 |
+| 239 | [Tokyo Revengers](https://myanimelist.net/anime/42249) | 42249 |
+| 240 | [Tokyo Revengers: Christmas Showdown](https://myanimelist.net/anime/50608) | 50608 |
+| 241 | [Tokyo Revengers: Tenjiku-hen](https://myanimelist.net/anime/54918) | 54918 |
+| 242 | [Tower of God](https://myanimelist.net/anime/40221) | 40221 |
+| 243 | [Tower of God Season 2](https://myanimelist.net/anime/52635) | 52635 |
+| 244 | [Tower of God Season 2: Workshop Battle](https://myanimelist.net/anime/59989) | 59989 |
+| 245 | [Tsukimichi -Moonlit Fantasy-](https://myanimelist.net/anime/43523) | 43523 |
+| 246 | [Tsukimichi -Moonlit Fantasy- Season 2](https://myanimelist.net/anime/49889) | 49889 |
+| 247 | [Undead Murder Farce](https://myanimelist.net/anime/54790) | 54790 |
+| 248 | [Valkyrie Drive: Mermaid](https://myanimelist.net/anime/30385) | 30385 |
+| 249 | [Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord](https://myanimelist.net/anime/54837) | 54837 |
+| 250 | [Vinland Saga](https://myanimelist.net/anime/37521) | 37521 |
+| 251 | [Why Does Nobody Remember Me in This World?](https://myanimelist.net/anime/56062) | 56062 |
+| 252 | [Yamada-kun and the Seven Witches](https://myanimelist.net/anime/28677) | 28677 |
+| 253 | [Zom 100: Bucket List of the Dead](https://myanimelist.net/anime/54112) | 54112 |
 ## Watching (14)
 
 | # | Title | MAL ID |
